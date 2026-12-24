@@ -52,6 +52,66 @@
 			"sid": 932569440670464
 		},
 		{
+			"eventType": "variable",
+			"name": "toxicDead",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 677310192611118
+		},
+		{
+			"eventType": "variable",
+			"name": "fireDead",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 317472795579272
+		},
+		{
+			"eventType": "variable",
+			"name": "fireStarted",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 691601853871804
+		},
+		{
+			"eventType": "variable",
+			"name": "fireFading",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 206475690087619
+		},
+		{
+			"eventType": "variable",
+			"name": "fireFade",
+			"type": "number",
+			"initialValue": "100",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 877522463844275
+		},
+		{
+			"eventType": "variable",
+			"name": "playerDead",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 804360050042656
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -956,12 +1016,30 @@
 							"sid": 496661605544656,
 							"parameters": {
 								"variable": "nyawa",
-								"comparison": 0,
+								"comparison": 3,
 								"value": "0"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 137916212949591,
+							"parameters": {
+								"variable": "playerDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
+						{
+							"id": "set-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 437854011307931,
+							"parameters": {
+								"variable": "playerDead",
+								"value": "true"
+							}
+						},
 						{
 							"id": "set-animation",
 							"objectClass": "hpnyawa",
@@ -969,6 +1047,14 @@
 							"parameters": {
 								"animation": "\"0\"",
 								"from": "beginning"
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 436494587712422,
+							"parameters": {
+								"tag": "\"bgm_game3\""
 							}
 						},
 						{
@@ -1002,6 +1088,15 @@
 							"parameters": {
 								"object": "TOCISSPIT"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 331120784571462,
+							"parameters": {
+								"variable": "fireDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
@@ -1032,6 +1127,15 @@
 							"parameters": {
 								"object": "kuasaNature"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 293528899313975,
+							"parameters": {
+								"variable": "toxicDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
@@ -1062,6 +1166,15 @@
 							"parameters": {
 								"object": "kuasaCahaya"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 876283649052584,
+							"parameters": {
+								"variable": "toxicDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
@@ -1334,12 +1447,35 @@
 							"sid": 341454826063489,
 							"parameters": {
 								"variable": "nyawatoxic",
-								"comparison": 0,
+								"comparison": 3,
 								"value": "0"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 995804662659477,
+							"parameters": {
+								"variable": "toxicDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
+						{
+							"id": "set-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 848932621041910,
+							"parameters": {
+								"variable": "toxicDead",
+								"value": "true"
+							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "TOCISSPIT",
+							"sid": 464027216360409
+						},
 						{
 							"id": "set-animation",
 							"objectClass": "ENEMY1",
@@ -1363,7 +1499,7 @@
 							"objectClass": "System",
 							"sid": 455331737273663,
 							"parameters": {
-								"seconds": "3",
+								"seconds": "1.25",
 								"use-timescale": true
 							}
 						},
@@ -1371,24 +1507,6 @@
 							"id": "destroy",
 							"objectClass": "enemyToxic",
 							"sid": 609514421466388
-						},
-						{
-							"id": "set-eventvar-value",
-							"objectClass": "System",
-							"sid": 264033997043843,
-							"parameters": {
-								"variable": "ENEMY",
-								"value": "1"
-							}
-						},
-						{
-							"id": "wait",
-							"objectClass": "System",
-							"sid": 362448238728697,
-							"parameters": {
-								"seconds": "2",
-								"use-timescale": true
-							}
 						},
 						{
 							"id": "set-visible",
@@ -1404,6 +1522,15 @@
 							"sid": 777541143777395,
 							"parameters": {
 								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 264033997043843,
+							"parameters": {
+								"variable": "ENEMY",
+								"value": "1"
 							}
 						}
 					],
@@ -1429,6 +1556,15 @@
 								"comparison": 4,
 								"value": "0"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 556748050351000,
+							"parameters": {
+								"variable": "toxicDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
@@ -1478,9 +1614,27 @@
 								"comparison": 0,
 								"value": "1"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 243232636774191,
+							"parameters": {
+								"variable": "fireStarted"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
+						{
+							"id": "set-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 330041955385788,
+							"parameters": {
+								"variable": "fireStarted",
+								"value": "true"
+							}
+						},
 						{
 							"id": "set-visible",
 							"objectClass": "enemyApi",
@@ -1511,6 +1665,15 @@
 							"parameters": {
 								"object": "FIREBALL"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 543351469153042,
+							"parameters": {
+								"variable": "fireDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
@@ -1541,6 +1704,25 @@
 							"parameters": {
 								"object": "kuasaAir"
 							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 933036267483378,
+							"parameters": {
+								"variable": "ENEMY",
+								"comparison": 0,
+								"value": "1"
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 244358845754502,
+							"parameters": {
+								"variable": "fireDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
@@ -1571,6 +1753,25 @@
 							"parameters": {
 								"object": "kuasaAngin"
 							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 383246650384807,
+							"parameters": {
+								"variable": "ENEMY",
+								"comparison": 0,
+								"value": "1"
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 468078710640758,
+							"parameters": {
+								"variable": "fireDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
@@ -1843,12 +2044,54 @@
 							"sid": 856229210802188,
 							"parameters": {
 								"variable": "nyawaApi",
-								"comparison": 0,
+								"comparison": 3,
 								"value": "0"
 							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 276764435872705,
+							"parameters": {
+								"variable": "ENEMY",
+								"comparison": 0,
+								"value": "1"
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 776501337685476,
+							"parameters": {
+								"variable": "fireDead"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
+						{
+							"id": "set-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 953877912449475,
+							"parameters": {
+								"variable": "fireDead",
+								"value": "true"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 688470289254409,
+							"parameters": {
+								"variable": "ENEMY",
+								"value": "2"
+							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "FIREBALL",
+							"sid": 214845168417041
+						},
 						{
 							"id": "set-animation",
 							"objectClass": "ENEMY2",
@@ -1856,6 +2099,27 @@
 							"parameters": {
 								"animation": "\"0\"",
 								"from": "beginning"
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 149827482694690,
+							"parameters": {
+								"tag": "\"bgm_game3\""
+							}
+						},
+						{
+							"id": "play-by-name",
+							"objectClass": "Audio",
+							"sid": 959987816500716,
+							"parameters": {
+								"folder": "sounds",
+								"audio-file-name": "\"boss_defeat\"",
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
 							}
 						},
 						{
@@ -1872,7 +2136,25 @@
 							"objectClass": "System",
 							"sid": 209068836194852,
 							"parameters": {
-								"seconds": "4",
+								"seconds": "0.65",
+								"use-timescale": true
+							}
+						},
+						{
+							"id": "set-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 689785299605651,
+							"parameters": {
+								"variable": "fireFading",
+								"value": "true"
+							}
+						},
+						{
+							"id": "wait",
+							"objectClass": "System",
+							"sid": 536848881391838,
+							"parameters": {
+								"seconds": "0.35",
 								"use-timescale": true
 							}
 						},
@@ -1886,7 +2168,7 @@
 							"objectClass": "System",
 							"sid": 491091676340663,
 							"parameters": {
-								"seconds": "2",
+								"seconds": "0.25",
 								"use-timescale": true
 							}
 						},
@@ -1896,6 +2178,49 @@
 						}
 					],
 					"sid": 217483400210647
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 357193977017431,
+							"parameters": {
+								"variable": "fireFading"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 799453888399615,
+							"parameters": {
+								"variable": "fireFade",
+								"comparison": 4,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 569727774496415,
+							"parameters": {
+								"variable": "fireFade",
+								"value": "max(fireFade-280*dt, 0)"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "enemyApi",
+							"sid": 944087865628699,
+							"parameters": {
+								"opacity": "fireFade"
+							}
+						}
+					],
+					"sid": 181694640085007
 				},
 				{
 					"eventType": "block",
@@ -1997,6 +2322,15 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
+					"sid": 113335710846319,
+					"parameters": {
+						"variable": "nyawatoxic",
+						"value": "9"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
 					"sid": 298950018097471,
 					"parameters": {
 						"variable": "nyawaApi",
@@ -2004,12 +2338,81 @@
 					}
 				},
 				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 701355783598379,
+					"parameters": {
+						"variable": "toxicDead",
+						"value": "false"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 709892947243564,
+					"parameters": {
+						"variable": "fireDead",
+						"value": "false"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 122447098939720,
+					"parameters": {
+						"variable": "fireStarted",
+						"value": "false"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 449830259020562,
+					"parameters": {
+						"variable": "fireFading",
+						"value": "false"
+					}
+				},
+				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 113335710846319,
+					"sid": 433917618717253,
 					"parameters": {
-						"variable": "ENEMY",
-						"value": "9"
+						"variable": "fireFade",
+						"value": "100"
+					}
+				},
+				{
+					"id": "set-boolean-eventvar",
+					"objectClass": "System",
+					"sid": 209726053225330,
+					"parameters": {
+						"variable": "playerDead",
+						"value": "false"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "enemyApi",
+					"sid": 815039635068851,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "enemyApi",
+					"sid": 252896664587154,
+					"parameters": {
+						"opacity": "100"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "ENEMY1",
+					"sid": 504030371640458,
+					"parameters": {
+						"visibility": "visible"
 					}
 				},
 				{
@@ -2018,6 +2421,67 @@
 					"sid": 276677433831459,
 					"parameters": {
 						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 731542486802913,
+					"parameters": {
+						"tag": "\"bgm_menu\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 985048324830230,
+					"parameters": {
+						"tag": "\"bgm_game1\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 832877753085411,
+					"parameters": {
+						"tag": "\"bgm_game1end\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 238574354507634,
+					"parameters": {
+						"tag": "\"bgm_game2\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 684510696572958,
+					"parameters": {
+						"tag": "\"bgm_gameover\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 135165861169621,
+					"parameters": {
+						"tag": "\"bgm_victory\""
+					}
+				},
+				{
+					"id": "play-by-name",
+					"objectClass": "Audio",
+					"sid": 920696056932829,
+					"parameters": {
+						"folder": "sounds",
+						"audio-file-name": "\"bgm_game3\"",
+						"loop": "looping",
+						"volume": "-1",
+						"stereo-pan": "0",
+						"tag-optional": "\"bgm_game3\""
 					}
 				},
 				{

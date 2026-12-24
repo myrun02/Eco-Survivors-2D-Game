@@ -2,6 +2,142 @@
 	"name": "Event HOME",
 	"events": [
 		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 176635276683261
+				}
+			],
+			"actions": [
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 472937311156969,
+					"parameters": {
+						"tag": "\"bgm_game1\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 833678256888630,
+					"parameters": {
+						"tag": "\"bgm_game1end\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 925012055745738,
+					"parameters": {
+						"tag": "\"bgm_game2\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 104152064070365,
+					"parameters": {
+						"tag": "\"bgm_game3\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 117665035430797,
+					"parameters": {
+						"tag": "\"bgm_gameover\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 910019915189947,
+					"parameters": {
+						"tag": "\"bgm_victory\""
+					}
+				}
+			],
+			"sid": 232484014670231
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 267928756398218
+				},
+				{
+					"id": "is-tag-playing",
+					"objectClass": "Audio",
+					"sid": 985316653257697,
+					"parameters": {
+						"tag": "\"bgm_menu\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "play-by-name",
+					"objectClass": "Audio",
+					"sid": 281091338096079,
+					"parameters": {
+						"folder": "sounds",
+						"audio-file-name": "\"bgm_menu\"",
+						"loop": "looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"bgm_menu\""
+					}
+				}
+			],
+			"sid": 636420962172250
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-object-clicked",
+					"objectClass": "Mouse",
+					"sid": 903594195074463,
+					"parameters": {
+						"mouse-button": "left",
+						"click-type": "clicked",
+						"object-clicked": "BGHOME"
+					}
+				},
+				{
+					"id": "is-tag-playing",
+					"objectClass": "Audio",
+					"sid": 838510221090567,
+					"parameters": {
+						"tag": "\"bgm_menu\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "play-by-name",
+					"objectClass": "Audio",
+					"sid": 731666786124112,
+					"parameters": {
+						"folder": "sounds",
+						"audio-file-name": "\"bgm_menu\"",
+						"loop": "looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"bgm_menu\""
+					}
+				}
+			],
+			"sid": 648954087459284
+		},
+		{
 			"eventType": "group",
 			"disabled": false,
 			"title": "MOUSE HOVER",
@@ -481,32 +617,6 @@
 				}
 			],
 			"sid": 882956447647377
-		},
-		{
-			"eventType": "block",
-			"conditions": [
-				{
-					"id": "on-start-of-layout",
-					"objectClass": "System",
-					"sid": 558411938963371
-				}
-			],
-			"actions": [
-				{
-					"id": "play-by-name",
-					"objectClass": "Audio",
-					"sid": 436149821721433,
-					"parameters": {
-						"folder": "sounds",
-						"audio-file-name": "\"main\"",
-						"loop": "looping",
-						"volume": "20",
-						"stereo-pan": "0",
-						"tag-optional": "\"\""
-					}
-				}
-			],
-			"sid": 396428129772522
 		}
 	],
 	"sid": 370375551416386

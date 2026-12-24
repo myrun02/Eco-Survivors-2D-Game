@@ -102,6 +102,41 @@
 				}
 			],
 			"sid": 830478887050172
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-start-of-layout",
+					"objectClass": "System",
+					"sid": 291188237886140
+				},
+				{
+					"id": "is-tag-playing",
+					"objectClass": "Audio",
+					"sid": 974277267739179,
+					"parameters": {
+						"tag": "\"bgm_menu\""
+					},
+					"isInverted": true
+				}
+			],
+			"actions": [
+				{
+					"id": "play-by-name",
+					"objectClass": "Audio",
+					"sid": 804499797059071,
+					"parameters": {
+						"folder": "sounds",
+						"audio-file-name": "\"bgm_menu\"",
+						"loop": "looping",
+						"volume": "0",
+						"stereo-pan": "0",
+						"tag-optional": "\"bgm_menu\""
+					}
+				}
+			],
+			"sid": 180406813218326
 		}
 	],
 	"sid": 652874662194400

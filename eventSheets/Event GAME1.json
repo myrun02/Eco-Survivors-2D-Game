@@ -222,6 +222,67 @@
 							}
 						},
 						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 671594182663861,
+							"parameters": {
+								"tag": "\"bgm_menu\""
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 911904676095177,
+							"parameters": {
+								"tag": "\"bgm_game1end\""
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 255002863139316,
+							"parameters": {
+								"tag": "\"bgm_game2\""
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 534627178374064,
+							"parameters": {
+								"tag": "\"bgm_game3\""
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 860125564552519,
+							"parameters": {
+								"tag": "\"bgm_gameover\""
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 875134360163032,
+							"parameters": {
+								"tag": "\"bgm_victory\""
+							}
+						},
+						{
+							"id": "play-by-name",
+							"objectClass": "Audio",
+							"sid": 252852288546869,
+							"parameters": {
+								"folder": "sounds",
+								"audio-file-name": "\"bgm_game1\"",
+								"loop": "looping",
+								"volume": "-1",
+								"stereo-pan": "0",
+								"tag-optional": "\"bgm_game1\""
+							}
+						},
+						{
 							"id": "wait",
 							"objectClass": "System",
 							"sid": 709560371846919,
@@ -1989,6 +2050,14 @@
 							"sid": 165655571345803,
 							"parameters": {
 								"visibility": "invisible"
+							}
+						},
+						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 586163357101975,
+							"parameters": {
+								"tag": "\"bgm_game1\""
 							}
 						},
 						{

@@ -1061,11 +1061,11 @@
 				],
 				"sid": 116697249253893,
 				"name": "DEATH",
-				"isLooping": true,
+				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,
 				"repeatTo": 0,
-				"speed": 5
+				"speed": 6
 			}
 		],
 		"subfolders": []

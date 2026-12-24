@@ -342,6 +342,67 @@
 					"parameters": {
 						"opacity": "0"
 					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 715176819957972,
+					"parameters": {
+						"tag": "\"bgm_menu\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 662138844967635,
+					"parameters": {
+						"tag": "\"bgm_game1\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 716608370060297,
+					"parameters": {
+						"tag": "\"bgm_game1end\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 284072761104513,
+					"parameters": {
+						"tag": "\"bgm_game3\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 715245672388026,
+					"parameters": {
+						"tag": "\"bgm_gameover\""
+					}
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 521598274689738,
+					"parameters": {
+						"tag": "\"bgm_victory\""
+					}
+				},
+				{
+					"id": "play-by-name",
+					"objectClass": "Audio",
+					"sid": 704192264944138,
+					"parameters": {
+						"folder": "sounds",
+						"audio-file-name": "\"bgm_game2\"",
+						"loop": "looping",
+						"volume": "-1",
+						"stereo-pan": "0",
+						"tag-optional": "\"bgm_game2\""
+					}
 				}
 			],
 			"sid": 324097346697007
@@ -1791,6 +1852,14 @@
 							}
 						},
 						{
+							"id": "stop",
+							"objectClass": "Audio",
+							"sid": 585810210650542,
+							"parameters": {
+								"tag": "\"bgm_game2\""
+							}
+						},
+						{
 							"id": "wait",
 							"objectClass": "System",
 							"sid": 675498956247849,
@@ -1947,6 +2016,14 @@
 					"id": "destroy",
 					"objectClass": "matahari",
 					"sid": 937299743639676
+				},
+				{
+					"id": "stop",
+					"objectClass": "Audio",
+					"sid": 617277525358238,
+					"parameters": {
+						"tag": "\"bgm_game2\""
+					}
 				},
 				{
 					"id": "play-by-name",

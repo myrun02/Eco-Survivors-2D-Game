@@ -334,6 +334,70 @@
 					"file-info": {
 						"purpose": "none"
 					}
+				},
+				{
+					"name": "bgm_menu.wav",
+					"type": "audio/wav",
+					"sid": 213551835083445,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "bgm_game1.wav",
+					"type": "audio/wav",
+					"sid": 358421226076918,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "bgm_game1end.wav",
+					"type": "audio/wav",
+					"sid": 142290827243886,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "bgm_game2.wav",
+					"type": "audio/wav",
+					"sid": 506834131468073,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "bgm_game3.wav",
+					"type": "audio/wav",
+					"sid": 388222921435550,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "victory.wav",
+					"type": "audio/wav",
+					"sid": 389934039037261,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "boss_defeat.wav",
+					"type": "audio/wav",
+					"sid": 901618891959105,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "bgm_gameover.wav",
+					"type": "audio/wav",
+					"sid": 738258640837403,
+					"file-info": {
+						"purpose": "none"
+					}
 				}
 			],
 			"subfolders": []

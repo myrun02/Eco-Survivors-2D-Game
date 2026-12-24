@@ -201,7 +201,7 @@
 				],
 				"sid": 170774370011421,
 				"name": "Idle",
-				"isLooping": false,
+				"isLooping": true,
 				"isPingPong": false,
 				"repeatCount": 1,
 				"repeatTo": 0,
