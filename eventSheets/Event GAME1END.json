@@ -2,6 +2,46 @@
 	"name": "Event GAME1END",
 	"events": [
 		{
+			"eventType": "variable",
+			"name": "enteringPortal",
+			"type": "boolean",
+			"initialValue": "false",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 389820633476544
+		},
+		{
+			"eventType": "variable",
+			"name": "fadeStateEnd",
+			"type": "number",
+			"initialValue": "1",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 799934156817520
+		},
+		{
+			"eventType": "variable",
+			"name": "fadeAlphaEnd",
+			"type": "number",
+			"initialValue": "100",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 649747037633335
+		},
+		{
+			"eventType": "variable",
+			"name": "playerAlpha",
+			"type": "number",
+			"initialValue": "100",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 284748176968930
+		},
+		{
 			"eventType": "group",
 			"disabled": false,
 			"title": "PLAYER MOVEMENT2",
@@ -14,17 +54,26 @@
 						{
 							"id": "key-is-down",
 							"objectClass": "Keyboard",
-							"sid": 386754091940230,
+							"sid": 804424849110698,
 							"parameters": {
 								"key": 87
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 610822244193176,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
 							"id": "simulate-control",
 							"objectClass": "playerEND",
-							"sid": 640151662380796,
+							"sid": 213553997274132,
 							"behaviorType": "8Direction",
 							"parameters": {
 								"control": "up"
@@ -33,14 +82,14 @@
 						{
 							"id": "set-animation",
 							"objectClass": "playerEND",
-							"sid": 384588122292170,
+							"sid": 651491253257075,
 							"parameters": {
 								"animation": "\"atasjalan\"",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 780370977430349
+					"sid": 524404963414165
 				},
 				{
 					"eventType": "block",
@@ -48,24 +97,33 @@
 						{
 							"id": "on-key-released",
 							"objectClass": "Keyboard",
-							"sid": 632920612541232,
+							"sid": 437345557372363,
 							"parameters": {
 								"key": 87
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 624698770674504,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
 							"id": "set-animation",
 							"objectClass": "playerEND",
-							"sid": 544687164010348,
+							"sid": 557613850627932,
 							"parameters": {
 								"animation": "\"atas\"",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 770748767657595
+					"sid": 554413012827681
 				},
 				{
 					"eventType": "block",
@@ -73,17 +131,26 @@
 						{
 							"id": "key-is-down",
 							"objectClass": "Keyboard",
-							"sid": 660623306890665,
+							"sid": 483489892933580,
 							"parameters": {
 								"key": 65
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 874115575945226,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
 							"id": "simulate-control",
 							"objectClass": "playerEND",
-							"sid": 869391085782348,
+							"sid": 638667212112812,
 							"behaviorType": "8Direction",
 							"parameters": {
 								"control": "left"
@@ -92,14 +159,14 @@
 						{
 							"id": "set-animation",
 							"objectClass": "playerEND",
-							"sid": 787175714117798,
+							"sid": 995666319349160,
 							"parameters": {
 								"animation": "\"kirijalan\"",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 291476241459722
+					"sid": 421685836862787
 				},
 				{
 					"eventType": "block",
@@ -107,24 +174,33 @@
 						{
 							"id": "on-key-released",
 							"objectClass": "Keyboard",
-							"sid": 764530032830225,
+							"sid": 878365841921896,
 							"parameters": {
 								"key": 65
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 805230830526465,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
 							"id": "set-animation",
 							"objectClass": "playerEND",
-							"sid": 852433217106010,
+							"sid": 483755878567527,
 							"parameters": {
 								"animation": "\"kiri\"",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 644275726718260
+					"sid": 100306725597076
 				},
 				{
 					"eventType": "block",
@@ -132,17 +208,26 @@
 						{
 							"id": "key-is-down",
 							"objectClass": "Keyboard",
-							"sid": 475965616005812,
+							"sid": 670319546154382,
 							"parameters": {
 								"key": 83
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 134989464268584,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
 							"id": "simulate-control",
 							"objectClass": "playerEND",
-							"sid": 171875572636867,
+							"sid": 974740969835528,
 							"behaviorType": "8Direction",
 							"parameters": {
 								"control": "down"
@@ -151,14 +236,14 @@
 						{
 							"id": "set-animation",
 							"objectClass": "playerEND",
-							"sid": 848043498246869,
+							"sid": 383918173782397,
 							"parameters": {
 								"animation": "\"bawahjalan\"",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 825853385727521
+					"sid": 814400354995377
 				},
 				{
 					"eventType": "block",
@@ -166,24 +251,33 @@
 						{
 							"id": "on-key-released",
 							"objectClass": "Keyboard",
-							"sid": 613016084075511,
+							"sid": 401387168307559,
 							"parameters": {
 								"key": 83
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 777151539365486,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
 							"id": "set-animation",
 							"objectClass": "playerEND",
-							"sid": 286122730633161,
+							"sid": 113762162147033,
 							"parameters": {
 								"animation": "\"bawah\"",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 920338057322571
+					"sid": 892843435541234
 				},
 				{
 					"eventType": "block",
@@ -191,17 +285,26 @@
 						{
 							"id": "key-is-down",
 							"objectClass": "Keyboard",
-							"sid": 861177996543687,
+							"sid": 895573614497268,
 							"parameters": {
 								"key": 68
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 852439658969416,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
 							"id": "simulate-control",
 							"objectClass": "playerEND",
-							"sid": 860177848295831,
+							"sid": 446265212006233,
 							"behaviorType": "8Direction",
 							"parameters": {
 								"control": "right"
@@ -210,14 +313,14 @@
 						{
 							"id": "set-animation",
 							"objectClass": "playerEND",
-							"sid": 347485418667673,
+							"sid": 651055438286344,
 							"parameters": {
 								"animation": "\"kananjalan\"",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 986900195744648
+					"sid": 654204720518602
 				},
 				{
 					"eventType": "block",
@@ -225,27 +328,344 @@
 						{
 							"id": "on-key-released",
 							"objectClass": "Keyboard",
-							"sid": 122568993396860,
+							"sid": 828910623208096,
 							"parameters": {
 								"key": 68
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 189967783902356,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
 							"id": "set-animation",
 							"objectClass": "playerEND",
-							"sid": 977421797224888,
+							"sid": 706438240164308,
 							"parameters": {
 								"animation": "\"kanan\"",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 859115666108358
+					"sid": 835959519286923
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 993287284080398,
+							"parameters": {
+								"key": 38
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 954594627576031,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "playerEND",
+							"sid": 475534090084330,
+							"behaviorType": "8Direction",
+							"parameters": {
+								"control": "up"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 306727654571269,
+							"parameters": {
+								"animation": "\"atasjalan\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 792104373861025
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-released",
+							"objectClass": "Keyboard",
+							"sid": 591476258471102,
+							"parameters": {
+								"key": 38
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 405456728376055,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 412421122834356,
+							"parameters": {
+								"animation": "\"atas\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 890101495533401
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 403531018062547,
+							"parameters": {
+								"key": 37
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 115278511492712,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "playerEND",
+							"sid": 991630269187759,
+							"behaviorType": "8Direction",
+							"parameters": {
+								"control": "left"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 144150427873213,
+							"parameters": {
+								"animation": "\"kirijalan\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 908913168231948
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-released",
+							"objectClass": "Keyboard",
+							"sid": 459986056236360,
+							"parameters": {
+								"key": 37
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 976637147550849,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 557695192089289,
+							"parameters": {
+								"animation": "\"kiri\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 628182915203952
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 400817571981337,
+							"parameters": {
+								"key": 40
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 669438595159638,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "playerEND",
+							"sid": 382966490055257,
+							"behaviorType": "8Direction",
+							"parameters": {
+								"control": "down"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 327957891244520,
+							"parameters": {
+								"animation": "\"bawahjalan\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 791387016949381
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-released",
+							"objectClass": "Keyboard",
+							"sid": 799729164515020,
+							"parameters": {
+								"key": 40
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 819659796162415,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 948921875110430,
+							"parameters": {
+								"animation": "\"bawah\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 998111975533419
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 177590697836023,
+							"parameters": {
+								"key": 39
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 849173536271715,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "simulate-control",
+							"objectClass": "playerEND",
+							"sid": 231609829680196,
+							"behaviorType": "8Direction",
+							"parameters": {
+								"control": "right"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 991930062440817,
+							"parameters": {
+								"animation": "\"kananjalan\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 185726632974080
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-released",
+							"objectClass": "Keyboard",
+							"sid": 761972921596778,
+							"parameters": {
+								"key": 39
+							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 127015848456391,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 655577536038162,
+							"parameters": {
+								"animation": "\"kanan\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 827525927028820
 				}
 			],
-			"sid": 810436713662443
+			"sid": 385895445193467
 		},
 		{
 			"eventType": "group",
@@ -260,22 +680,90 @@
 						{
 							"id": "on-start-of-layout",
 							"objectClass": "System",
-							"sid": 139902464491818
+							"sid": 797658821472595
 						}
 					],
 					"actions": [
 						{
 							"id": "set-layout-scale",
 							"objectClass": "System",
-							"sid": 402798547780310,
+							"sid": 786969117918515,
 							"parameters": {
 								"scale": "2"
 							}
 						},
 						{
+							"id": "set-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 900490397465661,
+							"parameters": {
+								"variable": "enteringPortal",
+								"value": "false"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 479002836376300,
+							"parameters": {
+								"variable": "fadeStateEnd",
+								"value": "1"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 862659549836187,
+							"parameters": {
+								"variable": "fadeAlphaEnd",
+								"value": "100"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 613441532553295,
+							"parameters": {
+								"variable": "playerAlpha",
+								"value": "100"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "playerEND",
+							"sid": 477396480236098,
+							"parameters": {
+								"opacity": "100"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "FadeOverlay",
+							"sid": 843302164982272,
+							"parameters": {
+								"opacity": "100"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "FadeOverlay",
+							"sid": 302865813810042,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "WalkHere",
+							"sid": 588203447263661,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
 							"id": "set-visible",
 							"objectClass": "dialogend",
-							"sid": 451027575352807,
+							"sid": 959666175855831,
 							"parameters": {
 								"visibility": "invisible"
 							}
@@ -283,22 +771,124 @@
 						{
 							"id": "wait",
 							"objectClass": "System",
-							"sid": 804428991558208,
+							"sid": 814825899821710,
 							"parameters": {
-								"seconds": "3",
+								"seconds": "4",
 								"use-timescale": true
 							}
 						},
 						{
 							"id": "set-visible",
 							"objectClass": "Sprite19",
-							"sid": 437162196055063,
+							"sid": 250472267541937,
 							"parameters": {
 								"visibility": "invisible"
 							}
 						}
 					],
-					"sid": 114851024751995
+					"sid": 142477941516528
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 989572555927819,
+							"parameters": {
+								"variable": "fadeStateEnd",
+								"comparison": 0,
+								"value": "1"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 234098177863378,
+							"parameters": {
+								"variable": "fadeAlphaEnd",
+								"value": "max(fadeAlphaEnd-110*dt, 0)"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "FadeOverlay",
+							"sid": 465208864617733,
+							"parameters": {
+								"opacity": "fadeAlphaEnd"
+							}
+						}
+					],
+					"sid": 957675196286472
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 291391076998844,
+							"parameters": {
+								"variable": "fadeStateEnd",
+								"comparison": 0,
+								"value": "1"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 462226625695325,
+							"parameters": {
+								"variable": "fadeAlphaEnd",
+								"comparison": 3,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 817798972816708,
+							"parameters": {
+								"variable": "fadeStateEnd",
+								"value": "0"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "FadeOverlay",
+							"sid": 761748468736476,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 716299153644003
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "every-tick",
+							"objectClass": "System",
+							"sid": 738571232465484
+						}
+					],
+					"actions": [
+						{
+							"id": "set-position",
+							"objectClass": "WalkHere",
+							"sid": 641261610575485,
+							"parameters": {
+								"x": "608",
+								"y": "118+sin(time*220)*3"
+							}
+						}
+					],
+					"sid": 157515778942554
 				},
 				{
 					"eventType": "block",
@@ -306,7 +896,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "playerEND",
-							"sid": 363172386339026,
+							"sid": 682084691325880,
 							"parameters": {
 								"object": "borakpakcik"
 							}
@@ -316,7 +906,7 @@
 						{
 							"id": "set-visible",
 							"objectClass": "dialogend",
-							"sid": 717711180812198,
+							"sid": 492268313910065,
 							"parameters": {
 								"visibility": "visible"
 							}
@@ -324,13 +914,13 @@
 						{
 							"id": "set-visible",
 							"objectClass": "Sprite18",
-							"sid": 524596914052790,
+							"sid": 399899978875207,
 							"parameters": {
 								"visibility": "invisible"
 							}
 						}
 					],
-					"sid": 294527357589947
+					"sid": 928712832507105
 				},
 				{
 					"eventType": "block",
@@ -338,48 +928,197 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "playerEND",
-							"sid": 394255559151159,
+							"sid": 932178516383764,
 							"parameters": {
 								"object": "portal"
 							}
+						},
+						{
+							"id": "compare-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 374190340338146,
+							"parameters": {
+								"variable": "enteringPortal"
+							},
+							"isInverted": true
 						}
 					],
 					"actions": [
 						{
+							"id": "set-boolean-eventvar",
+							"objectClass": "System",
+							"sid": 364263683480781,
+							"parameters": {
+								"variable": "enteringPortal",
+								"value": "true"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "playerEND",
+							"sid": 860324083121913,
+							"parameters": {
+								"animation": "\"atas\"",
+								"from": "beginning"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "WalkHere",
+							"sid": 844685688043745,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						},
+						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 906433573291348,
+							"sid": 458431653287745,
 							"parameters": {
 								"folder": "sounds",
-								"audio-file-name": "\"teleport\"",
+								"audio-file-name": "\"portal_enter\"",
 								"loop": "not-looping",
-								"volume": "20",
+								"volume": "6",
 								"stereo-pan": "0",
 								"tag-optional": "\"\""
 							}
 						},
 						{
-							"id": "wait",
+							"id": "set-eventvar-value",
 							"objectClass": "System",
-							"sid": 311465868280346,
+							"sid": 675873643125024,
 							"parameters": {
-								"seconds": "2",
-								"use-timescale": true
+								"variable": "fadeAlphaEnd",
+								"value": "0"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "FadeOverlay",
+							"sid": 654837533149919,
+							"parameters": {
+								"opacity": "0"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "FadeOverlay",
+							"sid": 996809722746116,
+							"parameters": {
+								"visibility": "visible"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 381917871403218,
+							"parameters": {
+								"variable": "fadeStateEnd",
+								"value": "2"
+							}
+						}
+					],
+					"sid": 936847981782312
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 773903498381775,
+							"parameters": {
+								"variable": "fadeStateEnd",
+								"comparison": 0,
+								"value": "2"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 501762444467263,
+							"parameters": {
+								"variable": "playerAlpha",
+								"value": "max(playerAlpha-120*dt, 0)"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "playerEND",
+							"sid": 196549055195004,
+							"parameters": {
+								"opacity": "playerAlpha"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 253908991857456,
+							"parameters": {
+								"variable": "fadeAlphaEnd",
+								"value": "min(fadeAlphaEnd+75*dt, 100)"
+							}
+						},
+						{
+							"id": "set-opacity",
+							"objectClass": "FadeOverlay",
+							"sid": 662964650263895,
+							"parameters": {
+								"opacity": "fadeAlphaEnd"
+							}
+						}
+					],
+					"sid": 841275423715566
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 324774575396137,
+							"parameters": {
+								"variable": "fadeStateEnd",
+								"comparison": 0,
+								"value": "2"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 453976645836704,
+							"parameters": {
+								"variable": "fadeAlphaEnd",
+								"comparison": 5,
+								"value": "100"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 423101088149135,
+							"parameters": {
+								"variable": "fadeStateEnd",
+								"value": "3"
 							}
 						},
 						{
 							"id": "go-to-layout",
 							"objectClass": "System",
-							"sid": 722364889014793,
+							"sid": 676115890735215,
 							"parameters": {
 								"layout": "GAME2"
 							}
 						}
 					],
-					"sid": 429786867884627
+					"sid": 479969076082424
 				}
 			],
-			"sid": 466599100041176
+			"sid": 647323162463824
 		}
 	],
 	"sid": 582876333310668

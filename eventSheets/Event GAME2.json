@@ -132,19 +132,29 @@
 			"sid": 912345678901234
 		},
 		{
+			"eventType": "variable",
+			"name": "portalOpacity",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 136269623867910
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
 					"id": "on-start-of-layout",
 					"objectClass": "System",
-					"sid": 767741943326578
+					"sid": 730410717836791
 				}
 			],
 			"actions": [
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 521602095599150,
+					"sid": 114758962737240,
 					"parameters": {
 						"variable": "air",
 						"value": "0"
@@ -153,7 +163,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 444362930085525,
+					"sid": 921003879587024,
 					"parameters": {
 						"variable": "plant",
 						"value": "0"
@@ -162,7 +172,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 459033726138066,
+					"sid": 118510055442546,
 					"parameters": {
 						"variable": "sun",
 						"value": "0"
@@ -171,7 +181,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 961496873615739,
+					"sid": 781461987695167,
 					"parameters": {
 						"variable": "water",
 						"value": "0"
@@ -180,7 +190,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 755628971742727,
+					"sid": 591550074902197,
 					"parameters": {
 						"variable": "playershealth",
 						"value": "3"
@@ -189,7 +199,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 994166718384072,
+					"sid": 572608111543998,
 					"parameters": {
 						"variable": "RandomObstacles",
 						"value": "0"
@@ -198,7 +208,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 336522078938639,
+					"sid": 772534682256468,
 					"parameters": {
 						"variable": "RandomItems",
 						"value": "0"
@@ -207,7 +217,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 201177227748189,
+					"sid": 228670431657819,
 					"parameters": {
 						"variable": "spawnobstacle",
 						"value": "1"
@@ -216,7 +226,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 766395946142062,
+					"sid": 854867425377585,
 					"parameters": {
 						"variable": "spawncollectable",
 						"value": "1"
@@ -225,7 +235,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 972051995083553,
+					"sid": 599343366929961,
 					"parameters": {
 						"variable": "canmove",
 						"value": "0"
@@ -234,7 +244,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 240743370060399,
+					"sid": 427457723241854,
 					"parameters": {
 						"variable": "portalready",
 						"value": "0"
@@ -243,24 +253,76 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 912345678901235,
+					"sid": 472543761686342,
 					"parameters": {
 						"variable": "gameover",
 						"value": "0"
 					}
 				},
 				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 507425841609884,
+					"parameters": {
+						"variable": "portalOpacity",
+						"value": "0"
+					}
+				},
+				{
+					"id": "destroy",
+					"objectClass": "watah",
+					"sid": 937443723409338
+				},
+				{
+					"id": "destroy",
+					"objectClass": "angin",
+					"sid": 195605617139291
+				},
+				{
+					"id": "destroy",
+					"objectClass": "matahari",
+					"sid": 151311255650320
+				},
+				{
+					"id": "destroy",
+					"objectClass": "pokoks",
+					"sid": 955787112300394
+				},
+				{
+					"id": "destroy",
+					"objectClass": "firered",
+					"sid": 885621362852381
+				},
+				{
+					"id": "destroy",
+					"objectClass": "toxicgallen",
+					"sid": 667829538869059
+				},
+				{
+					"id": "destroy",
+					"objectClass": "smoke",
+					"sid": 120165074997443
+				},
+				{
 					"id": "set-visible",
 					"objectClass": "portal2",
-					"sid": 684221116169554,
+					"sid": 586744249690777,
 					"parameters": {
 						"visibility": "invisible"
 					}
 				},
 				{
+					"id": "set-opacity",
+					"objectClass": "portal2",
+					"sid": 235048082589325,
+					"parameters": {
+						"opacity": "0"
+					}
+				},
+				{
 					"id": "set-collisions-enabled",
 					"objectClass": "portal2",
-					"sid": 881130835888363,
+					"sid": 102847369568165,
 					"parameters": {
 						"collisions": "disabled"
 					}
@@ -268,19 +330,27 @@
 				{
 					"id": "set-visible",
 					"objectClass": "Sprite17",
-					"sid": 340875437938198,
+					"sid": 345749650899252,
 					"parameters": {
 						"visibility": "invisible"
 					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "Sprite17",
+					"sid": 623754961959329,
+					"parameters": {
+						"opacity": "0"
+					}
 				}
 			],
-			"sid": 909360829458801
+			"sid": 324097346697007
 		},
 		{
 			"eventType": "group",
 			"disabled": false,
 			"title": "MASTER SPAWNER & MOVEMENT",
-			"description": "Single shared timer so items and obstacles never overlap",
+			"description": "Single shared timer with inline ground alignment and 5-item cap per element",
 			"isActiveOnStart": true,
 			"children": [
 				{
@@ -289,7 +359,7 @@
 						{
 							"id": "compare-eventvar",
 							"objectClass": "System",
-							"sid": 912345678901236,
+							"sid": 696580992602156,
 							"parameters": {
 								"variable": "spawnobstacle",
 								"comparison": 0,
@@ -299,7 +369,7 @@
 						{
 							"id": "every-x-seconds",
 							"objectClass": "System",
-							"sid": 649337606529393,
+							"sid": 366433320663686,
 							"parameters": {
 								"interval-seconds": "random(1.0, 2.0)"
 							}
@@ -309,14 +379,14 @@
 						{
 							"id": "set-eventvar-value",
 							"objectClass": "System",
-							"sid": 912345678901237,
+							"sid": 815351036093427,
 							"parameters": {
 								"variable": "RandomItems",
 								"value": "choose(1, 1, 2, 2, 3, 3, 4, 4, 5, 6, 7)"
 							}
 						}
 					],
-					"sid": 912345678901245,
+					"sid": 811494614238443,
 					"children": [
 						{
 							"eventType": "block",
@@ -324,30 +394,36 @@
 								{
 									"id": "compare-eventvar",
 									"objectClass": "System",
-									"sid": 912345678901238,
+									"sid": 811221288234041,
 									"parameters": {
 										"variable": "RandomItems",
 										"comparison": 0,
 										"value": "1"
 									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 254828640414052,
+									"parameters": {
+										"variable": "water",
+										"comparison": 5,
+										"value": "5"
+									}
 								}
 							],
 							"actions": [
 								{
-									"id": "create-object",
+									"id": "set-eventvar-value",
 									"objectClass": "System",
-									"sid": 164453327679802,
+									"sid": 388444270241119,
 									"parameters": {
-										"object-to-create": "watah",
-										"layer": "0",
-										"x": "LayoutWidth+120",
-										"y": "lantai.BBoxTop-watah.Height/2",
-										"create-hierarchy": false,
-										"template-name": "\"\""
+										"variable": "RandomItems",
+										"value": "choose(2, 3, 4, 5, 6, 7)"
 									}
 								}
 							],
-							"sid": 459067905701853
+							"sid": 616981564736860
 						},
 						{
 							"eventType": "block",
@@ -355,30 +431,36 @@
 								{
 									"id": "compare-eventvar",
 									"objectClass": "System",
-									"sid": 912345678901239,
+									"sid": 781345952015722,
 									"parameters": {
 										"variable": "RandomItems",
 										"comparison": 0,
 										"value": "2"
 									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 697710611610494,
+									"parameters": {
+										"variable": "air",
+										"comparison": 5,
+										"value": "5"
+									}
 								}
 							],
 							"actions": [
 								{
-									"id": "create-object",
+									"id": "set-eventvar-value",
 									"objectClass": "System",
-									"sid": 739704285627988,
+									"sid": 159652774953075,
 									"parameters": {
-										"object-to-create": "angin",
-										"layer": "0",
-										"x": "LayoutWidth+120",
-										"y": "lantai.BBoxTop-angin.Height/2",
-										"create-hierarchy": false,
-										"template-name": "\"\""
+										"variable": "RandomItems",
+										"value": "choose(3, 4, 5, 6, 7)"
 									}
 								}
 							],
-							"sid": 826710641455602
+							"sid": 936943160014658
 						},
 						{
 							"eventType": "block",
@@ -386,30 +468,36 @@
 								{
 									"id": "compare-eventvar",
 									"objectClass": "System",
-									"sid": 912345678901240,
+									"sid": 648748456617690,
 									"parameters": {
 										"variable": "RandomItems",
 										"comparison": 0,
 										"value": "3"
 									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 233610884936893,
+									"parameters": {
+										"variable": "plant",
+										"comparison": 5,
+										"value": "5"
+									}
 								}
 							],
 							"actions": [
 								{
-									"id": "create-object",
+									"id": "set-eventvar-value",
 									"objectClass": "System",
-									"sid": 306893755208359,
+									"sid": 182555293054999,
 									"parameters": {
-										"object-to-create": "pokoks",
-										"layer": "0",
-										"x": "LayoutWidth+120",
-										"y": "lantai.BBoxTop-pokoks.Height/2",
-										"create-hierarchy": false,
-										"template-name": "\"\""
+										"variable": "RandomItems",
+										"value": "choose(4, 5, 6, 7)"
 									}
 								}
 							],
-							"sid": 161092697644454
+							"sid": 997370464665052
 						},
 						{
 							"eventType": "block",
@@ -417,30 +505,36 @@
 								{
 									"id": "compare-eventvar",
 									"objectClass": "System",
-									"sid": 912345678901241,
+									"sid": 614016081174425,
 									"parameters": {
 										"variable": "RandomItems",
 										"comparison": 0,
 										"value": "4"
 									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 170349152845129,
+									"parameters": {
+										"variable": "sun",
+										"comparison": 5,
+										"value": "5"
+									}
 								}
 							],
 							"actions": [
 								{
-									"id": "create-object",
+									"id": "set-eventvar-value",
 									"objectClass": "System",
-									"sid": 850886729580331,
+									"sid": 610338357601235,
 									"parameters": {
-										"object-to-create": "matahari",
-										"layer": "0",
-										"x": "LayoutWidth+120",
-										"y": "lantai.BBoxTop-matahari.Height/2",
-										"create-hierarchy": false,
-										"template-name": "\"\""
+										"variable": "RandomItems",
+										"value": "choose(1, 2, 3, 5, 6, 7)"
 									}
 								}
 							],
-							"sid": 983742332668792
+							"sid": 440982097294336
 						},
 						{
 							"eventType": "block",
@@ -448,7 +542,318 @@
 								{
 									"id": "compare-eventvar",
 									"objectClass": "System",
-									"sid": 912345678901242,
+									"sid": 332405858881710,
+									"parameters": {
+										"variable": "RandomItems",
+										"comparison": 0,
+										"value": "1"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 311782510328102,
+									"parameters": {
+										"variable": "water",
+										"comparison": 5,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 473695136368912,
+									"parameters": {
+										"variable": "RandomItems",
+										"value": "choose(2, 5, 6, 7)"
+									}
+								}
+							],
+							"sid": 100246241775382
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 232992793937572,
+									"parameters": {
+										"variable": "RandomItems",
+										"comparison": 0,
+										"value": "2"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 715561671489080,
+									"parameters": {
+										"variable": "air",
+										"comparison": 5,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 228182598674238,
+									"parameters": {
+										"variable": "RandomItems",
+										"value": "choose(3, 5, 6, 7)"
+									}
+								}
+							],
+							"sid": 636028859621887
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 572049212360837,
+									"parameters": {
+										"variable": "RandomItems",
+										"comparison": 0,
+										"value": "3"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 970844626423387,
+									"parameters": {
+										"variable": "plant",
+										"comparison": 5,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 944756947472837,
+									"parameters": {
+										"variable": "RandomItems",
+										"value": "choose(5, 6, 7)"
+									}
+								}
+							],
+							"sid": 384414788067131
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 884969860817807,
+									"parameters": {
+										"variable": "RandomItems",
+										"comparison": 0,
+										"value": "1"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 790124357670005,
+									"parameters": {
+										"variable": "water",
+										"comparison": 2,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "create-object",
+									"objectClass": "System",
+									"sid": 632061918853034,
+									"parameters": {
+										"object-to-create": "watah",
+										"layer": "0",
+										"x": "LayoutWidth+120",
+										"y": "lantai.BBoxTop",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "watah",
+									"sid": 137030130533366,
+									"parameters": {
+										"x": "Self.X",
+										"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
+									}
+								}
+							],
+							"sid": 179175072476730
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 783698957083567,
+									"parameters": {
+										"variable": "RandomItems",
+										"comparison": 0,
+										"value": "2"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 537748093366221,
+									"parameters": {
+										"variable": "air",
+										"comparison": 2,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "create-object",
+									"objectClass": "System",
+									"sid": 226451338505940,
+									"parameters": {
+										"object-to-create": "angin",
+										"layer": "0",
+										"x": "LayoutWidth+120",
+										"y": "lantai.BBoxTop",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "angin",
+									"sid": 565930581585698,
+									"parameters": {
+										"x": "Self.X",
+										"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
+									}
+								}
+							],
+							"sid": 716376024317953
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 314988238247970,
+									"parameters": {
+										"variable": "RandomItems",
+										"comparison": 0,
+										"value": "3"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 518467962727369,
+									"parameters": {
+										"variable": "plant",
+										"comparison": 2,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "create-object",
+									"objectClass": "System",
+									"sid": 275715357413031,
+									"parameters": {
+										"object-to-create": "pokoks",
+										"layer": "0",
+										"x": "LayoutWidth+120",
+										"y": "lantai.BBoxTop",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "pokoks",
+									"sid": 956401958673003,
+									"parameters": {
+										"x": "Self.X",
+										"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
+									}
+								}
+							],
+							"sid": 605167527674824
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 128186285767748,
+									"parameters": {
+										"variable": "RandomItems",
+										"comparison": 0,
+										"value": "4"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 304402243111128,
+									"parameters": {
+										"variable": "sun",
+										"comparison": 2,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "create-object",
+									"objectClass": "System",
+									"sid": 218311186551710,
+									"parameters": {
+										"object-to-create": "matahari",
+										"layer": "0",
+										"x": "LayoutWidth+120",
+										"y": "lantai.BBoxTop",
+										"create-hierarchy": false,
+										"template-name": "\"\""
+									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "matahari",
+									"sid": 573564652354619,
+									"parameters": {
+										"x": "Self.X",
+										"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
+									}
+								}
+							],
+							"sid": 785691714446245
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 902345451022808,
 									"parameters": {
 										"variable": "RandomItems",
 										"comparison": 0,
@@ -460,18 +865,27 @@
 								{
 									"id": "create-object",
 									"objectClass": "System",
-									"sid": 163497596099286,
+									"sid": 635715650341524,
 									"parameters": {
 										"object-to-create": "firered",
 										"layer": "0",
-										"x": "LayoutWidth+100",
-										"y": "lantai.BBoxTop-firered.Height/2",
+										"x": "LayoutWidth+120",
+										"y": "lantai.BBoxTop",
 										"create-hierarchy": false,
 										"template-name": "\"\""
 									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "firered",
+									"sid": 303043316519318,
+									"parameters": {
+										"x": "Self.X",
+										"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
+									}
 								}
 							],
-							"sid": 404855913684657
+							"sid": 158470763838705
 						},
 						{
 							"eventType": "block",
@@ -479,7 +893,7 @@
 								{
 									"id": "compare-eventvar",
 									"objectClass": "System",
-									"sid": 912345678901243,
+									"sid": 897156868578535,
 									"parameters": {
 										"variable": "RandomItems",
 										"comparison": 0,
@@ -491,18 +905,27 @@
 								{
 									"id": "create-object",
 									"objectClass": "System",
-									"sid": 748413416400369,
+									"sid": 698303122890009,
 									"parameters": {
 										"object-to-create": "toxicgallen",
 										"layer": "0",
 										"x": "LayoutWidth+120",
-										"y": "lantai.BBoxTop-toxicgallen.Height-30",
+										"y": "lantai.BBoxTop",
 										"create-hierarchy": false,
 										"template-name": "\"\""
 									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "toxicgallen",
+									"sid": 758352124123527,
+									"parameters": {
+										"x": "Self.X",
+										"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
+									}
 								}
 							],
-							"sid": 513719655433133
+							"sid": 665683060249019
 						},
 						{
 							"eventType": "block",
@@ -510,7 +933,7 @@
 								{
 									"id": "compare-eventvar",
 									"objectClass": "System",
-									"sid": 912345678901244,
+									"sid": 189710126285073,
 									"parameters": {
 										"variable": "RandomItems",
 										"comparison": 0,
@@ -522,18 +945,27 @@
 								{
 									"id": "create-object",
 									"objectClass": "System",
-									"sid": 378830647722634,
+									"sid": 400984615793167,
 									"parameters": {
 										"object-to-create": "smoke",
 										"layer": "0",
 										"x": "LayoutWidth+120",
-										"y": "lantai.BBoxTop-smoke.Height-30",
+										"y": "lantai.BBoxTop",
 										"create-hierarchy": false,
 										"template-name": "\"\""
 									}
+								},
+								{
+									"id": "set-position",
+									"objectClass": "smoke",
+									"sid": 232128355030014,
+									"parameters": {
+										"x": "Self.X",
+										"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
+									}
 								}
 							],
-							"sid": 911967695449917
+							"sid": 700166090242684
 						}
 					]
 				},
@@ -543,68 +975,75 @@
 						{
 							"id": "every-tick",
 							"objectClass": "System",
-							"sid": 463331058689426
+							"sid": 130165167191369
 						}
 					],
 					"actions": [
 						{
-							"id": "set-x",
+							"id": "set-position",
 							"objectClass": "watah",
-							"sid": 755005452452633,
+							"sid": 340833980476014,
 							"parameters": {
-								"x": "watah.X-GAMESPEED*dt"
+								"x": "Self.X-GAMESPEED*dt",
+								"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
 							}
 						},
 						{
-							"id": "set-x",
+							"id": "set-position",
 							"objectClass": "angin",
-							"sid": 878649588944822,
+							"sid": 746763911505271,
 							"parameters": {
-								"x": "angin.X-GAMESPEED*dt"
+								"x": "Self.X-GAMESPEED*dt",
+								"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
 							}
 						},
 						{
-							"id": "set-x",
+							"id": "set-position",
 							"objectClass": "matahari",
-							"sid": 680841466415464,
+							"sid": 424230321052221,
 							"parameters": {
-								"x": "matahari.X-GAMESPEED*dt"
+								"x": "Self.X-GAMESPEED*dt",
+								"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
 							}
 						},
 						{
-							"id": "set-x",
+							"id": "set-position",
 							"objectClass": "pokoks",
-							"sid": 105645154019851,
+							"sid": 515659541801495,
 							"parameters": {
-								"x": "pokoks.X-GAMESPEED*dt"
+								"x": "Self.X-GAMESPEED*dt",
+								"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
 							}
 						},
 						{
-							"id": "set-x",
+							"id": "set-position",
 							"objectClass": "smoke",
-							"sid": 809867117936462,
+							"sid": 689573091938221,
 							"parameters": {
-								"x": "smoke.X-GAMESPEED*dt"
+								"x": "Self.X-GAMESPEED*dt",
+								"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
 							}
 						},
 						{
-							"id": "set-x",
+							"id": "set-position",
 							"objectClass": "toxicgallen",
-							"sid": 949939838938721,
+							"sid": 578444989928618,
 							"parameters": {
-								"x": "toxicgallen.X-GAMESPEED*dt"
+								"x": "Self.X-GAMESPEED*dt",
+								"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
 							}
 						},
 						{
-							"id": "set-x",
+							"id": "set-position",
 							"objectClass": "firered",
-							"sid": 901424113797235,
+							"sid": 199325216316702,
 							"parameters": {
-								"x": "firered.X-GAMESPEED*dt"
+								"x": "Self.X-GAMESPEED*dt",
+								"y": "lantai.BBoxTop-(Self.BBoxBottom-Self.Y)"
 							}
 						}
 					],
-					"sid": 814957403259223
+					"sid": 765428161582091
 				},
 				{
 					"eventType": "block",
@@ -612,7 +1051,7 @@
 						{
 							"id": "compare-x",
 							"objectClass": "watah",
-							"sid": 878619624899257,
+							"sid": 775806941071395,
 							"parameters": {
 								"comparison": 2,
 								"x-co-ordinate": "-100"
@@ -623,10 +1062,10 @@
 						{
 							"id": "destroy",
 							"objectClass": "watah",
-							"sid": 976635421151322
+							"sid": 222561572776015
 						}
 					],
-					"sid": 546802752918485
+					"sid": 912334045204539
 				},
 				{
 					"eventType": "block",
@@ -634,7 +1073,7 @@
 						{
 							"id": "compare-x",
 							"objectClass": "pokoks",
-							"sid": 376206810818321,
+							"sid": 810061973328885,
 							"parameters": {
 								"comparison": 2,
 								"x-co-ordinate": "-100"
@@ -645,10 +1084,10 @@
 						{
 							"id": "destroy",
 							"objectClass": "pokoks",
-							"sid": 582818133075925
+							"sid": 806834137702174
 						}
 					],
-					"sid": 923724448202971
+					"sid": 798759795183386
 				},
 				{
 					"eventType": "block",
@@ -656,7 +1095,7 @@
 						{
 							"id": "compare-x",
 							"objectClass": "angin",
-							"sid": 470046032368097,
+							"sid": 823035863622269,
 							"parameters": {
 								"comparison": 2,
 								"x-co-ordinate": "-100"
@@ -667,10 +1106,10 @@
 						{
 							"id": "destroy",
 							"objectClass": "angin",
-							"sid": 271139812506534
+							"sid": 874290565591879
 						}
 					],
-					"sid": 198783247261554
+					"sid": 198734918643853
 				},
 				{
 					"eventType": "block",
@@ -678,7 +1117,7 @@
 						{
 							"id": "compare-x",
 							"objectClass": "matahari",
-							"sid": 269156217303831,
+							"sid": 900401186092290,
 							"parameters": {
 								"comparison": 2,
 								"x-co-ordinate": "-100"
@@ -689,10 +1128,10 @@
 						{
 							"id": "destroy",
 							"objectClass": "matahari",
-							"sid": 598076961509837
+							"sid": 855726117465740
 						}
 					],
-					"sid": 534629738605970
+					"sid": 838620229046243
 				},
 				{
 					"eventType": "block",
@@ -700,7 +1139,7 @@
 						{
 							"id": "compare-x",
 							"objectClass": "firered",
-							"sid": 547794239508659,
+							"sid": 642272081411336,
 							"parameters": {
 								"comparison": 2,
 								"x-co-ordinate": "-100"
@@ -711,10 +1150,10 @@
 						{
 							"id": "destroy",
 							"objectClass": "firered",
-							"sid": 195288486148915
+							"sid": 860726978078384
 						}
 					],
-					"sid": 785723543811231
+					"sid": 423981879729482
 				},
 				{
 					"eventType": "block",
@@ -722,7 +1161,7 @@
 						{
 							"id": "compare-x",
 							"objectClass": "smoke",
-							"sid": 901952034894018,
+							"sid": 826696230326634,
 							"parameters": {
 								"comparison": 2,
 								"x-co-ordinate": "-100"
@@ -733,10 +1172,10 @@
 						{
 							"id": "destroy",
 							"objectClass": "smoke",
-							"sid": 385895863549007
+							"sid": 441208629953016
 						}
 					],
-					"sid": 368261625742934
+					"sid": 585127250078075
 				},
 				{
 					"eventType": "block",
@@ -744,7 +1183,7 @@
 						{
 							"id": "compare-x",
 							"objectClass": "toxicgallen",
-							"sid": 235718602863509,
+							"sid": 919822840240498,
 							"parameters": {
 								"comparison": 2,
 								"x-co-ordinate": "-100"
@@ -755,13 +1194,13 @@
 						{
 							"id": "destroy",
 							"objectClass": "toxicgallen",
-							"sid": 793006419359756
+							"sid": 759579488878857
 						}
 					],
-					"sid": 218869553791290
+					"sid": 994698011347512
 				}
 			],
-			"sid": 963558926528403
+			"sid": 308218414720863
 		},
 		{
 			"eventType": "group",
@@ -776,7 +1215,7 @@
 						{
 							"id": "on-key-pressed",
 							"objectClass": "Keyboard",
-							"sid": 821766873730938,
+							"sid": 411762356382571,
 							"parameters": {
 								"key": 87
 							}
@@ -786,14 +1225,14 @@
 						{
 							"id": "simulate-control",
 							"objectClass": "Aplayer2",
-							"sid": 579638176022981,
+							"sid": 594978915335037,
 							"behaviorType": "Platform",
 							"parameters": {
 								"control": "jump"
 							}
 						}
 					],
-					"sid": 782681167308357
+					"sid": 145091592252619
 				},
 				{
 					"eventType": "block",
@@ -801,7 +1240,7 @@
 						{
 							"id": "key-is-down",
 							"objectClass": "Keyboard",
-							"sid": 151194263291091,
+							"sid": 800551111288672,
 							"parameters": {
 								"key": 68
 							}
@@ -811,14 +1250,14 @@
 						{
 							"id": "simulate-control",
 							"objectClass": "Aplayer2",
-							"sid": 266231880266667,
+							"sid": 262765790450528,
 							"behaviorType": "Platform",
 							"parameters": {
 								"control": "right"
 							}
 						}
 					],
-					"sid": 169186784419727
+					"sid": 760094670114958
 				},
 				{
 					"eventType": "block",
@@ -826,7 +1265,7 @@
 						{
 							"id": "key-is-down",
 							"objectClass": "Keyboard",
-							"sid": 448736491791892,
+							"sid": 572093593209908,
 							"parameters": {
 								"key": 65
 							}
@@ -836,14 +1275,14 @@
 						{
 							"id": "simulate-control",
 							"objectClass": "Aplayer2",
-							"sid": 581853181560256,
+							"sid": 185488019822075,
 							"behaviorType": "Platform",
 							"parameters": {
 								"control": "left"
 							}
 						}
 					],
-					"sid": 830039279677650
+					"sid": 591318212927816
 				},
 				{
 					"eventType": "block",
@@ -851,7 +1290,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Aplayer2",
-							"sid": 673338203249610,
+							"sid": 409306910953939,
 							"parameters": {
 								"object": "watah"
 							}
@@ -861,7 +1300,7 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 348334239007355,
+							"sid": 550325359549345,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "\"coin\"",
@@ -872,21 +1311,46 @@
 							}
 						},
 						{
-							"id": "add-to-eventvar",
+							"id": "set-eventvar-value",
 							"objectClass": "System",
-							"sid": 359101939750965,
+							"sid": 610625162350578,
 							"parameters": {
 								"variable": "water",
-								"value": "1"
+								"value": "min(water+1, 5)"
 							}
 						},
 						{
 							"id": "destroy",
 							"objectClass": "watah",
-							"sid": 159613901202472
+							"sid": 151095447350989
 						}
 					],
-					"sid": 652943174125771
+					"sid": 866438879141171,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 736095879632993,
+									"parameters": {
+										"variable": "water",
+										"comparison": 5,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "destroy",
+									"objectClass": "watah",
+									"sid": 426858911161270
+								}
+							],
+							"sid": 866224684225107
+						}
+					]
 				},
 				{
 					"eventType": "block",
@@ -894,7 +1358,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Aplayer2",
-							"sid": 416890742579944,
+							"sid": 878699917844636,
 							"parameters": {
 								"object": "pokoks"
 							}
@@ -904,7 +1368,7 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 264391157935648,
+							"sid": 319134380737669,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "\"coin\"",
@@ -915,21 +1379,46 @@
 							}
 						},
 						{
-							"id": "add-to-eventvar",
+							"id": "set-eventvar-value",
 							"objectClass": "System",
-							"sid": 387314475635378,
+							"sid": 735692250145563,
 							"parameters": {
 								"variable": "plant",
-								"value": "1"
+								"value": "min(plant+1, 5)"
 							}
 						},
 						{
 							"id": "destroy",
 							"objectClass": "pokoks",
-							"sid": 545510173582790
+							"sid": 996743481380957
 						}
 					],
-					"sid": 706444831826865
+					"sid": 316916866135880,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 140500653670335,
+									"parameters": {
+										"variable": "plant",
+										"comparison": 5,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "destroy",
+									"objectClass": "pokoks",
+									"sid": 539435488397768
+								}
+							],
+							"sid": 928687098772379
+						}
+					]
 				},
 				{
 					"eventType": "block",
@@ -937,7 +1426,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Aplayer2",
-							"sid": 720929284308156,
+							"sid": 397470296541996,
 							"parameters": {
 								"object": "matahari"
 							}
@@ -947,7 +1436,7 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 620917320063155,
+							"sid": 704168029867908,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "\"coin\"",
@@ -958,21 +1447,46 @@
 							}
 						},
 						{
-							"id": "add-to-eventvar",
+							"id": "set-eventvar-value",
 							"objectClass": "System",
-							"sid": 976189900803297,
+							"sid": 596883181626894,
 							"parameters": {
 								"variable": "sun",
-								"value": "1"
+								"value": "min(sun+1, 5)"
 							}
 						},
 						{
 							"id": "destroy",
 							"objectClass": "matahari",
-							"sid": 570111852188486
+							"sid": 953200397147318
 						}
 					],
-					"sid": 728084223893761
+					"sid": 138280591784361,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 102254967158166,
+									"parameters": {
+										"variable": "sun",
+										"comparison": 5,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "destroy",
+									"objectClass": "matahari",
+									"sid": 286430210422131
+								}
+							],
+							"sid": 686027625115303
+						}
+					]
 				},
 				{
 					"eventType": "block",
@@ -980,7 +1494,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Aplayer2",
-							"sid": 938648216249002,
+							"sid": 834710578068187,
 							"parameters": {
 								"object": "angin"
 							}
@@ -990,7 +1504,7 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 510052066664037,
+							"sid": 153399010704170,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "\"coin\"",
@@ -1001,21 +1515,46 @@
 							}
 						},
 						{
-							"id": "add-to-eventvar",
+							"id": "set-eventvar-value",
 							"objectClass": "System",
-							"sid": 508875034649934,
+							"sid": 879086278394161,
 							"parameters": {
 								"variable": "air",
-								"value": "1"
+								"value": "min(air+1, 5)"
 							}
 						},
 						{
 							"id": "destroy",
 							"objectClass": "angin",
-							"sid": 285821542117565
+							"sid": 393585890785137
 						}
 					],
-					"sid": 836182058720212
+					"sid": 544822674837208,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 112795873651583,
+									"parameters": {
+										"variable": "air",
+										"comparison": 5,
+										"value": "5"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "destroy",
+									"objectClass": "angin",
+									"sid": 554992817392186
+								}
+							],
+							"sid": 184070326711771
+						}
+					]
 				},
 				{
 					"eventType": "block",
@@ -1023,60 +1562,60 @@
 						{
 							"id": "every-tick",
 							"objectClass": "System",
-							"sid": 912345678901247
+							"sid": 579412976550014
 						}
 					],
 					"actions": [
 						{
 							"id": "set-animation",
 							"objectClass": "Sprite13",
-							"sid": 771483175350903,
+							"sid": 714142390080479,
 							"parameters": {
-								"animation": "str(min(water, 10))",
+								"animation": "str(min(water, 5))",
 								"from": "beginning"
 							}
 						},
 						{
 							"id": "set-animation",
 							"objectClass": "Sprite14",
-							"sid": 445119473236249,
+							"sid": 238082966775982,
 							"parameters": {
-								"animation": "str(min(air, 10))",
+								"animation": "str(min(air, 5))",
 								"from": "beginning"
 							}
 						},
 						{
 							"id": "set-animation",
 							"objectClass": "Sprite15",
-							"sid": 536953075449625,
+							"sid": 294528416243107,
 							"parameters": {
-								"animation": "str(min(sun, 10))",
+								"animation": "str(min(sun, 5))",
 								"from": "beginning"
 							}
 						},
 						{
 							"id": "set-animation",
 							"objectClass": "Sprite16",
-							"sid": 356936145931893,
+							"sid": 225245834766117,
 							"parameters": {
-								"animation": "str(min(plant, 10))",
+								"animation": "str(min(plant, 5))",
 								"from": "beginning"
 							}
 						},
 						{
 							"id": "set-animation",
 							"objectClass": "NYAWA",
-							"sid": 167402753574968,
+							"sid": 805121616411060,
 							"parameters": {
 								"animation": "str(max(playershealth, 0))",
 								"from": "beginning"
 							}
 						}
 					],
-					"sid": 416144388201638
+					"sid": 315025399252225
 				}
 			],
-			"sid": 672628970178110
+			"sid": 227781888934756
 		},
 		{
 			"eventType": "group",
@@ -1091,7 +1630,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Aplayer2",
-							"sid": 749671997420656,
+							"sid": 498422762159183,
 							"parameters": {
 								"object": "toxicgallen"
 							}
@@ -1101,7 +1640,7 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 298019115811466,
+							"sid": 149267024800527,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "\"langgar\"",
@@ -1114,14 +1653,14 @@
 						{
 							"id": "subtract-from-eventvar",
 							"objectClass": "System",
-							"sid": 409056293845930,
+							"sid": 934324630987520,
 							"parameters": {
 								"variable": "playershealth",
 								"value": "1"
 							}
 						}
 					],
-					"sid": 652432026961883
+					"sid": 782272361352862
 				},
 				{
 					"eventType": "block",
@@ -1129,7 +1668,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Aplayer2",
-							"sid": 318453008534796,
+							"sid": 671834079631670,
 							"parameters": {
 								"object": "firered"
 							}
@@ -1139,7 +1678,7 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 496879044626084,
+							"sid": 285883286036734,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "\"langgar\"",
@@ -1152,14 +1691,14 @@
 						{
 							"id": "subtract-from-eventvar",
 							"objectClass": "System",
-							"sid": 735118225199732,
+							"sid": 361276087927861,
 							"parameters": {
 								"variable": "playershealth",
 								"value": "1"
 							}
 						}
 					],
-					"sid": 455775395461347
+					"sid": 887402783513723
 				},
 				{
 					"eventType": "block",
@@ -1167,7 +1706,7 @@
 						{
 							"id": "on-collision-with-another-object",
 							"objectClass": "Aplayer2",
-							"sid": 367690234520205,
+							"sid": 226758953805820,
 							"parameters": {
 								"object": "smoke"
 							}
@@ -1177,7 +1716,7 @@
 						{
 							"id": "play-by-name",
 							"objectClass": "Audio",
-							"sid": 884008724182615,
+							"sid": 524808292052760,
 							"parameters": {
 								"folder": "sounds",
 								"audio-file-name": "\"langgar\"",
@@ -1190,14 +1729,14 @@
 						{
 							"id": "subtract-from-eventvar",
 							"objectClass": "System",
-							"sid": 209263164485135,
+							"sid": 537010523747570,
 							"parameters": {
 								"variable": "playershealth",
 								"value": "1"
 							}
 						}
 					],
-					"sid": 796083224633285
+					"sid": 779760526695084
 				},
 				{
 					"eventType": "block",
@@ -1205,7 +1744,7 @@
 						{
 							"id": "compare-eventvar",
 							"objectClass": "System",
-							"sid": 272136803340056,
+							"sid": 586153399096798,
 							"parameters": {
 								"variable": "playershealth",
 								"comparison": 3,
@@ -1215,7 +1754,7 @@
 						{
 							"id": "compare-eventvar",
 							"objectClass": "System",
-							"sid": 912345678901248,
+							"sid": 881795763142520,
 							"parameters": {
 								"variable": "gameover",
 								"comparison": 0,
@@ -1227,7 +1766,7 @@
 						{
 							"id": "set-eventvar-value",
 							"objectClass": "System",
-							"sid": 912345678901249,
+							"sid": 978819732947528,
 							"parameters": {
 								"variable": "gameover",
 								"value": "1"
@@ -1236,7 +1775,7 @@
 						{
 							"id": "set-eventvar-value",
 							"objectClass": "System",
-							"sid": 912345678901250,
+							"sid": 692825912027355,
 							"parameters": {
 								"variable": "spawnobstacle",
 								"value": "0"
@@ -1245,7 +1784,7 @@
 						{
 							"id": "set-animation",
 							"objectClass": "NYAWA",
-							"sid": 861621387750628,
+							"sid": 608733966564527,
 							"parameters": {
 								"animation": "\"0\"",
 								"from": "beginning"
@@ -1254,7 +1793,7 @@
 						{
 							"id": "wait",
 							"objectClass": "System",
-							"sid": 621116936348765,
+							"sid": 675498956247849,
 							"parameters": {
 								"seconds": "1.5",
 								"use-timescale": true
@@ -1263,16 +1802,16 @@
 						{
 							"id": "go-to-layout",
 							"objectClass": "System",
-							"sid": 692703808884894,
+							"sid": 217850639681746,
 							"parameters": {
 								"layout": "END"
 							}
 						}
 					],
-					"sid": 487607155087383
+					"sid": 814047236953782
 				}
 			],
-			"sid": 882794107042499
+			"sid": 983227620061381
 		},
 		{
 			"eventType": "block",
@@ -1280,7 +1819,7 @@
 				{
 					"id": "compare-eventvar",
 					"objectClass": "System",
-					"sid": 912345678901251,
+					"sid": 328970644176626,
 					"parameters": {
 						"variable": "portalready",
 						"comparison": 0,
@@ -1290,41 +1829,41 @@
 				{
 					"id": "compare-eventvar",
 					"objectClass": "System",
-					"sid": 689777645993862,
+					"sid": 481876543416116,
 					"parameters": {
 						"variable": "air",
 						"comparison": 5,
-						"value": "10"
+						"value": "5"
 					}
 				},
 				{
 					"id": "compare-eventvar",
 					"objectClass": "System",
-					"sid": 242258727439231,
+					"sid": 801154834596724,
 					"parameters": {
 						"variable": "sun",
 						"comparison": 5,
-						"value": "10"
+						"value": "5"
 					}
 				},
 				{
 					"id": "compare-eventvar",
 					"objectClass": "System",
-					"sid": 142452478356055,
+					"sid": 460258296998449,
 					"parameters": {
 						"variable": "water",
 						"comparison": 5,
-						"value": "10"
+						"value": "5"
 					}
 				},
 				{
 					"id": "compare-eventvar",
 					"objectClass": "System",
-					"sid": 118448241907966,
+					"sid": 937351577696710,
 					"parameters": {
 						"variable": "plant",
 						"comparison": 5,
-						"value": "10"
+						"value": "5"
 					}
 				}
 			],
@@ -1332,7 +1871,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 887061320043874,
+					"sid": 567713930725421,
 					"parameters": {
 						"variable": "portalready",
 						"value": "1"
@@ -1341,7 +1880,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 788060512130916,
+					"sid": 452336936094712,
 					"parameters": {
 						"variable": "spawncollectable",
 						"value": "0"
@@ -1350,7 +1889,7 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 891465969590948,
+					"sid": 841831188231615,
 					"parameters": {
 						"variable": "spawnobstacle",
 						"value": "0"
@@ -1359,80 +1898,98 @@
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 930417801545935,
+					"sid": 661851894335673,
 					"parameters": {
 						"variable": "canmove",
 						"value": "1"
 					}
 				},
 				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 428079325084722,
+					"parameters": {
+						"variable": "portalOpacity",
+						"value": "0"
+					}
+				},
+				{
 					"id": "destroy",
 					"objectClass": "firered",
-					"sid": 137376073491350
+					"sid": 634708644235879
 				},
 				{
 					"id": "destroy",
 					"objectClass": "smoke",
-					"sid": 593062523819479
+					"sid": 203490626560970
 				},
 				{
 					"id": "destroy",
 					"objectClass": "toxicgallen",
-					"sid": 689785185726334
+					"sid": 351633369563080
 				},
 				{
 					"id": "destroy",
 					"objectClass": "watah",
-					"sid": 919134377105744
+					"sid": 303779542492436
 				},
 				{
 					"id": "destroy",
 					"objectClass": "angin",
-					"sid": 428151710602803
+					"sid": 717286482994145
 				},
 				{
 					"id": "destroy",
 					"objectClass": "pokoks",
-					"sid": 234114853137645
+					"sid": 724010725527045
 				},
 				{
 					"id": "destroy",
 					"objectClass": "matahari",
-					"sid": 292230895706790
+					"sid": 937299743639676
 				},
 				{
-					"id": "create-object",
-					"objectClass": "System",
-					"sid": 334494661103686,
+					"id": "play-by-name",
+					"objectClass": "Audio",
+					"sid": 908504943799436,
 					"parameters": {
-						"object-to-create": "portal2",
-						"layer": "0",
-						"x": "LayoutWidth-250",
-						"y": "lantai.Y-portal2.Height/9",
-						"create-hierarchy": false,
-						"template-name": "\"\""
+						"folder": "sounds",
+						"audio-file-name": "\"success\"",
+						"loop": "not-looping",
+						"volume": "5",
+						"stereo-pan": "0",
+						"tag-optional": "\"\""
 					}
 				},
 				{
-					"id": "set-visible",
+					"id": "set-position",
 					"objectClass": "portal2",
-					"sid": 916637605149738,
+					"sid": 785074225199219,
 					"parameters": {
-						"visibility": "visible"
+						"x": "LayoutWidth-250",
+						"y": "lantai.Y-portal2.Height/9"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "portal2",
+					"sid": 289813063582857,
+					"parameters": {
+						"opacity": "0"
 					}
 				},
 				{
 					"id": "set-collisions-enabled",
 					"objectClass": "portal2",
-					"sid": 870540389407741,
+					"sid": 271166810883537,
 					"parameters": {
-						"collisions": "enabled"
+						"collisions": "disabled"
 					}
 				},
 				{
 					"id": "set-visible",
-					"objectClass": "Sprite17",
-					"sid": 152899193453662,
+					"objectClass": "portal2",
+					"sid": 392123591585894,
 					"parameters": {
 						"visibility": "visible"
 					}
@@ -1440,14 +1997,128 @@
 				{
 					"id": "set-position",
 					"objectClass": "Sprite17",
-					"sid": 631521746831657,
+					"sid": 552559540147980,
 					"parameters": {
 						"x": "portal2.X",
 						"y": "portal2.Y-180"
 					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "Sprite17",
+					"sid": 313308241455189,
+					"parameters": {
+						"opacity": "0"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "Sprite17",
+					"sid": 720647233553453,
+					"parameters": {
+						"visibility": "visible"
+					}
 				}
 			],
-			"sid": 148236254476856
+			"sid": 734965487069061
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 941458383238049,
+					"parameters": {
+						"variable": "portalready",
+						"comparison": 5,
+						"value": "1"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 565905088661190,
+					"parameters": {
+						"variable": "portalOpacity",
+						"comparison": 2,
+						"value": "100"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 338275531626685,
+					"parameters": {
+						"variable": "portalOpacity",
+						"value": "min(portalOpacity+45*dt, 100)"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "portal2",
+					"sid": 182527820552415,
+					"parameters": {
+						"opacity": "portalOpacity"
+					}
+				},
+				{
+					"id": "set-opacity",
+					"objectClass": "Sprite17",
+					"sid": 142187613533394,
+					"parameters": {
+						"opacity": "portalOpacity"
+					}
+				}
+			],
+			"sid": 352697920741020
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 152956241244352,
+					"parameters": {
+						"variable": "portalready",
+						"comparison": 0,
+						"value": "1"
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 369954311594021,
+					"parameters": {
+						"variable": "portalOpacity",
+						"comparison": 5,
+						"value": "65"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 452442150383683,
+					"parameters": {
+						"variable": "portalready",
+						"value": "2"
+					}
+				},
+				{
+					"id": "set-collisions-enabled",
+					"objectClass": "portal2",
+					"sid": 197241850985971,
+					"parameters": {
+						"collisions": "enabled"
+					}
+				}
+			],
+			"sid": 753543679225079
 		},
 		{
 			"eventType": "block",
@@ -1455,7 +2126,7 @@
 				{
 					"id": "on-collision-with-another-object",
 					"objectClass": "Aplayer2",
-					"sid": 415606559848074,
+					"sid": 979680262587337,
 					"parameters": {
 						"object": "portal2"
 					}
@@ -1465,7 +2136,7 @@
 				{
 					"id": "play-by-name",
 					"objectClass": "Audio",
-					"sid": 709244946234822,
+					"sid": 150235128763170,
 					"parameters": {
 						"folder": "sounds",
 						"audio-file-name": "\"teleport\"",
@@ -1478,13 +2149,13 @@
 				{
 					"id": "go-to-layout",
 					"objectClass": "System",
-					"sid": 770326478834623,
+					"sid": 713050095015352,
 					"parameters": {
 						"layout": "GAME3"
 					}
 				}
 			],
-			"sid": 244093455123115
+			"sid": 482322488922769
 		}
 	],
 	"sid": 597134384806259

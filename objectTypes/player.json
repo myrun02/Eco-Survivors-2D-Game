@@ -28,8 +28,8 @@
 			{
 				"frames": [
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.42857142857142855,
 						"originY": 0.5,
 						"originalSource": "",
@@ -77,8 +77,8 @@
 			{
 				"frames": [
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5683453237410072,
 						"originY": 0.5111111111111111,
 						"originalSource": "",
@@ -130,8 +130,8 @@
 			{
 				"frames": [
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5158730158730159,
 						"originY": 0.4930875576036866,
 						"originalSource": "",
@@ -183,8 +183,8 @@
 			{
 				"frames": [
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.46923076923076923,
 						"originY": 0.4978540772532189,
 						"originalSource": "",
@@ -236,8 +236,8 @@
 			{
 				"frames": [
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.48214285714285715,
 						"originY": 0.525,
 						"originalSource": "",
@@ -278,8 +278,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.48214285714285715,
 						"originY": 0.525,
 						"originalSource": "",
@@ -316,8 +316,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.48214285714285715,
 						"originY": 0.525,
 						"originalSource": "",
@@ -358,8 +358,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.48214285714285715,
 						"originY": 0.525,
 						"originalSource": "",
@@ -407,8 +407,8 @@
 			{
 				"frames": [
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5357142857142857,
 						"originY": 0.4625,
 						"originalSource": "",
@@ -445,8 +445,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5357142857142857,
 						"originY": 0.4625,
 						"originalSource": "",
@@ -483,8 +483,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5357142857142857,
 						"originY": 0.4625,
 						"originalSource": "",
@@ -521,8 +521,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5357142857142857,
 						"originY": 0.4625,
 						"originalSource": "",
@@ -570,8 +570,8 @@
 			{
 				"frames": [
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
@@ -608,8 +608,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
@@ -646,8 +646,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
@@ -684,8 +684,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
@@ -733,8 +733,8 @@
 			{
 				"frames": [
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
@@ -771,8 +771,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
@@ -809,8 +809,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",
@@ -847,8 +847,8 @@
 						"tag": ""
 					},
 					{
-						"width": 56,
-						"height": 80,
+						"width": 112,
+						"height": 160,
 						"originX": 0.5,
 						"originY": 0.5,
 						"originalSource": "",

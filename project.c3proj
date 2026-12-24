@@ -1,6 +1,6 @@
 {
 	"projectFormatVersion": 1,
-	"savedWithRelease": 50604,
+	"savedWithRelease": 51502,
 	"name": "PROJECTGAME",
 	"runtime": "c3",
 	"useWorker": "auto",
@@ -200,7 +200,10 @@
 			"TiledBackground3",
 			"SpriteFont",
 			"SpriteFont2",
-			"Sprite"
+			"Sprite",
+			"CompleteBox",
+			"WalkHere",
+			"FadeOverlay"
 		],
 		"subfolders": []
 	},
@@ -304,6 +307,30 @@
 					"name": "click.webm",
 					"type": "audio/webm; codecs=opus",
 					"sid": 808371956482106,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "success.wav",
+					"type": "audio/wav",
+					"sid": 648291530472819,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "quest_complete.wav",
+					"type": "audio/wav",
+					"sid": 739104826519374,
+					"file-info": {
+						"purpose": "none"
+					}
+				},
+				{
+					"name": "portal_enter.wav",
+					"type": "audio/wav",
+					"sid": 582019374651928,
 					"file-info": {
 						"purpose": "none"
 					}
@@ -418,6 +445,7 @@
 		"authorEmail": "",
 		"authorWebsite": "",
 		"appId": "",
+		"androidAppCategory": "game",
 		"saveLLMContextFile": true,
 		"pixelRounding": false,
 		"fov": 0.7853981633974483,
@@ -451,7 +479,7 @@
 		"framerateMode": "vsync",
 		"fixedFramerate": 30,
 		"sampling": "trilinear",
-		"downscaling": "medium",
+		"downscaling": "high",
 		"renderingMode": "auto",
 		"anisotropicFiltering": "auto",
 		"zNear": 1,
@@ -460,6 +488,7 @@
 		"loaderStyle": "splash",
 		"preloadSounds": true,
 		"uidAllocationMode": "increment",
+		"collisionsMode": "2d",
 		"zAxisScale": "regular",
 		"cordovaiOSScheme": "app",
 		"cordovaAndroidScheme": "https",

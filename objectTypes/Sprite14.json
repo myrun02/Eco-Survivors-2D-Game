@@ -199,10 +199,10 @@
 			{
 				"frames": [
 					{
-						"width": 53,
-						"height": 68,
-						"originX": 0.5660377358490566,
-						"originY": 0.4411764705882353,
+						"width": 54,
+						"height": 69,
+						"originX": 0.5555555555555556,
+						"originY": 0.43478260869565216,
 						"originalSource": "",
 						"exportFormat": "lossless",
 						"exportQuality": 0.8,
