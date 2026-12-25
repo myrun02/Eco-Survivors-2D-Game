@@ -150,9 +150,9 @@
 					"locked": false,
 					"world": {
 						"x": 1050,
-						"y": 60,
+						"y": 53,
 						"width": 304,
-						"height": 66,
+						"height": 79,
 						"originX": 0.4411764705882353,
 						"originY": 0.46153846153846156,
 						"color": [
@@ -184,9 +184,9 @@
 					"locked": false,
 					"world": {
 						"x": 216,
-						"y": 60,
+						"y": 53,
 						"width": 304.0000000000001,
-						"height": 66,
+						"height": 79,
 						"originX": 0.5588235294117647,
 						"originY": 0.46153846153846156,
 						"color": [
@@ -252,9 +252,9 @@
 					"locked": false,
 					"world": {
 						"x": 1050,
-						"y": 60,
+						"y": 53,
 						"width": 304,
-						"height": 66,
+						"height": 79,
 						"originX": 0.4411764705882353,
 						"originY": 0.46153846153846156,
 						"color": [
@@ -346,10 +346,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 640,
-						"y": 84,
-						"width": 136,
-						"height": 153,
+						"x": 654.2886597938144,
+						"y": 65.18376068376068,
+						"width": 108,
+						"height": 116,
 						"originX": 0.4896907216494845,
 						"originY": 0.5085470085470085,
 						"color": [
@@ -797,6 +797,74 @@
 						"width": 51,
 						"height": 59,
 						"originX": 0.4827586206896552,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "InfoBtn",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "normal",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 140,
+					"sid": 883771227565242,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 99,
+						"y": 143,
+						"width": 80.4,
+						"height": 68.60000000000001,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "GuideGame3",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "intro",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 141,
+					"sid": 737159155345755,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 640,
+						"y": 404,
+						"width": 800,
+						"height": 472,
+						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
 							1,

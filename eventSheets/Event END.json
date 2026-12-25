@@ -18,9 +18,9 @@
 				{
 					"id": "set-scale",
 					"objectClass": "home",
-					"sid": 461644432672011,
+					"sid": 106546555515858,
 					"parameters": {
-						"scale": "1"
+						"scale": ".7"
 					}
 				}
 			],
@@ -43,9 +43,9 @@
 				{
 					"id": "set-scale",
 					"objectClass": "retry",
-					"sid": 116569042003853,
+					"sid": 498848857906152,
 					"parameters": {
-						"scale": "1"
+						"scale": ".7"
 					}
 				}
 			],
@@ -85,9 +85,9 @@
 				{
 					"id": "set-scale",
 					"objectClass": "home",
-					"sid": 506620995017834,
+					"sid": 124640956815365,
 					"parameters": {
-						"scale": "1.1"
+						"scale": ".8"
 					}
 				}
 			],
@@ -127,9 +127,9 @@
 				{
 					"id": "set-scale",
 					"objectClass": "retry",
-					"sid": 923651527022278,
+					"sid": 491321122535852,
 					"parameters": {
-						"scale": "1.1"
+						"scale": ".8"
 					}
 				}
 			],

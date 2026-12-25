@@ -142,6 +142,56 @@
 			"sid": 136269623867910
 		},
 		{
+			"eventType": "variable",
+			"name": "introShowing",
+			"type": "number",
+			"initialValue": "1",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 217000839498613
+		},
+		{
+			"eventType": "variable",
+			"name": "introTimer",
+			"type": "number",
+			"initialValue": "6",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 831115649576696
+		},
+		{
+			"eventType": "variable",
+			"name": "infoOpen",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 746352534190235
+		},
+		{
+			"eventType": "variable",
+			"name": "bgOffset",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 687183565906288
+		},
+		{
+			"eventType": "variable",
+			"name": "floorOffset",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 560204868786559
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -151,6 +201,14 @@
 				}
 			],
 			"actions": [
+				{
+					"id": "set-time-scale",
+					"objectClass": "System",
+					"sid": 831514056048931,
+					"parameters": {
+						"time-scale": "1"
+					}
+				},
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
@@ -220,7 +278,7 @@
 					"sid": 228670431657819,
 					"parameters": {
 						"variable": "spawnobstacle",
-						"value": "1"
+						"value": "0"
 					}
 				},
 				{
@@ -399,9 +457,125 @@
 						"folder": "sounds",
 						"audio-file-name": "\"bgm_game2\"",
 						"loop": "looping",
-						"volume": "-1",
+						"volume": "-5",
 						"stereo-pan": "0",
 						"tag-optional": "\"bgm_game2\""
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 326842040445563,
+					"parameters": {
+						"variable": "introShowing",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 543779985959397,
+					"parameters": {
+						"variable": "introTimer",
+						"value": "6"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 347431918835895,
+					"parameters": {
+						"variable": "infoOpen",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "InfoBtn",
+					"sid": 592433337083992,
+					"parameters": {
+						"animation": "\"normal\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-scale",
+					"objectClass": "InfoBtn",
+					"sid": 841962974857576,
+					"parameters": {
+						"scale": "0.55"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "GuideGame2",
+					"sid": 952320774771342,
+					"parameters": {
+						"animation": "\"intro\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "GuideGame2",
+					"sid": 177677365251172,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "move-to-top",
+					"objectClass": "GuideGame2",
+					"sid": 135875859006370
+				},
+				{
+					"id": "move-to-top",
+					"objectClass": "InfoBtn",
+					"sid": 825364223232227
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 252689722841038,
+					"parameters": {
+						"variable": "bgOffset",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 334765111200527,
+					"parameters": {
+						"variable": "floorOffset",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "bggame2",
+					"sid": 438187173633162,
+					"parameters": {
+						"x": "0",
+						"y": "0"
+					}
+				},
+				{
+					"id": "set-position",
+					"objectClass": "FloorScroll",
+					"sid": 306837466223697,
+					"parameters": {
+						"x": "0",
+						"y": "lantai.BBoxTop"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "Aplayer2",
+					"sid": 966137865658869,
+					"parameters": {
+						"animation": "\"kanan\"",
+						"from": "beginning"
 					}
 				}
 			],
@@ -414,6 +588,70 @@
 			"description": "Single shared timer with inline ground alignment and 5-item cap per element",
 			"isActiveOnStart": true,
 			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 322408093290872,
+							"parameters": {
+								"variable": "portalready",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 320286240657516,
+							"parameters": {
+								"variable": "gameover",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 976684119619782,
+							"parameters": {
+								"variable": "bgOffset",
+								"value": "(bgOffset+140*dt)%1600"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 297260787331475,
+							"parameters": {
+								"variable": "floorOffset",
+								"value": "(floorOffset+GAMESPEED*dt)%1600"
+							}
+						},
+						{
+							"id": "set-position",
+							"objectClass": "bggame2",
+							"sid": 287980390447499,
+							"parameters": {
+								"x": "-bgOffset",
+								"y": "0"
+							}
+						},
+						{
+							"id": "set-position",
+							"objectClass": "FloorScroll",
+							"sid": 913569481118697,
+							"parameters": {
+								"x": "-floorOffset",
+								"y": "lantai.BBoxTop"
+							}
+						}
+					],
+					"sid": 776368150433465
+				},
 				{
 					"eventType": "block",
 					"conditions": [
@@ -1280,6 +1518,16 @@
 							"parameters": {
 								"key": 87
 							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 902579784668749,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
 						}
 					],
 					"actions": [
@@ -1305,6 +1553,16 @@
 							"parameters": {
 								"key": 68
 							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 131810643338790,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
 						}
 					],
 					"actions": [
@@ -1329,6 +1587,16 @@
 							"sid": 572093593209908,
 							"parameters": {
 								"key": 65
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 624645421965747,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
 							}
 						}
 					],
@@ -1674,6 +1942,232 @@
 						}
 					],
 					"sid": 315025399252225
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 380402225821154,
+							"parameters": {
+								"key": 68
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 257366392313963,
+							"parameters": {
+								"key": 65
+							},
+							"isInverted": true
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 956905445672361,
+							"parameters": {
+								"variable": "gameover",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 160869166932100,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "trigger-once-while-true",
+							"objectClass": "System",
+							"sid": 727090931802501
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Aplayer2",
+							"sid": 113193399526849,
+							"parameters": {
+								"animation": "\"kanan\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 538463224380444
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-released",
+							"objectClass": "Keyboard",
+							"sid": 874796720018170,
+							"parameters": {
+								"key": 68
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 289294087996423,
+							"parameters": {
+								"key": 65
+							},
+							"isInverted": true
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 461404410614578,
+							"parameters": {
+								"variable": "gameover",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 807609828877297,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Aplayer2",
+							"sid": 275434161710903,
+							"parameters": {
+								"animation": "\"IDLE kanan\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 785371220375469
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 246562184774534,
+							"parameters": {
+								"key": 65
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 659026811491840,
+							"parameters": {
+								"key": 68
+							},
+							"isInverted": true
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 400819619513901,
+							"parameters": {
+								"variable": "gameover",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 325130781386884,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "trigger-once-while-true",
+							"objectClass": "System",
+							"sid": 471082565572991
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Aplayer2",
+							"sid": 309976261040860,
+							"parameters": {
+								"animation": "\"kiri\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 452042083043051
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-key-released",
+							"objectClass": "Keyboard",
+							"sid": 731602927997559,
+							"parameters": {
+								"key": 65
+							}
+						},
+						{
+							"id": "key-is-down",
+							"objectClass": "Keyboard",
+							"sid": 738016156352123,
+							"parameters": {
+								"key": 68
+							},
+							"isInverted": true
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 779426085011389,
+							"parameters": {
+								"variable": "gameover",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 601367739681690,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Aplayer2",
+							"sid": 734136042128390,
+							"parameters": {
+								"animation": "\"IDLE kiri\"",
+								"from": "beginning"
+							}
+						}
+					],
+					"sid": 919715332501772
 				}
 			],
 			"sid": 227781888934756
@@ -1719,6 +2213,11 @@
 								"variable": "playershealth",
 								"value": "1"
 							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "toxicgallen",
+							"sid": 989097940753477
 						}
 					],
 					"sid": 782272361352862
@@ -1757,6 +2256,11 @@
 								"variable": "playershealth",
 								"value": "1"
 							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "firered",
+							"sid": 464236488317434
 						}
 					],
 					"sid": 887402783513723
@@ -1795,6 +2299,11 @@
 								"variable": "playershealth",
 								"value": "1"
 							}
+						},
+						{
+							"id": "destroy",
+							"objectClass": "smoke",
+							"sid": 489981276987856
 						}
 					],
 					"sid": 779760526695084
@@ -1824,6 +2333,15 @@
 						}
 					],
 					"actions": [
+						{
+							"id": "set-animation",
+							"objectClass": "Aplayer2",
+							"sid": 868111883287978,
+							"parameters": {
+								"animation": "\"IDLE kanan\"",
+								"from": "beginning"
+							}
+						},
 						{
 							"id": "set-eventvar-value",
 							"objectClass": "System",
@@ -1937,6 +2455,15 @@
 				}
 			],
 			"actions": [
+				{
+					"id": "set-animation",
+					"objectClass": "Aplayer2",
+					"sid": 321401019707909,
+					"parameters": {
+						"animation": "\"IDLE kanan\"",
+						"from": "beginning"
+					}
+				},
 				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
@@ -2233,6 +2760,527 @@
 				}
 			],
 			"sid": 482322488922769
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "MISSION GUIDE & PAUSE",
+			"description": "6-second mission guide on start and top Info button pause/resume toggle",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "cursor-is-over-object",
+							"objectClass": "Mouse",
+							"sid": 359110234105201,
+							"parameters": {
+								"object": "InfoBtn"
+							}
+						},
+						{
+							"id": "trigger-once-while-true",
+							"objectClass": "System",
+							"sid": 670402561403035
+						}
+					],
+					"actions": [
+						{
+							"id": "play-by-name",
+							"objectClass": "Audio",
+							"sid": 439322598482664,
+							"parameters": {
+								"folder": "sounds",
+								"audio-file-name": "\"hover\"",
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
+							"id": "set-scale",
+							"objectClass": "InfoBtn",
+							"sid": 528678689345419,
+							"parameters": {
+								"scale": "0.61"
+							}
+						}
+					],
+					"sid": 779810042412256
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "cursor-is-over-object",
+							"objectClass": "Mouse",
+							"sid": 260636370067450,
+							"parameters": {
+								"object": "InfoBtn"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-scale",
+							"objectClass": "InfoBtn",
+							"sid": 775528641341261,
+							"parameters": {
+								"scale": "0.55"
+							}
+						}
+					],
+					"sid": 203160956004349
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 464239141953921,
+							"parameters": {
+								"variable": "introShowing",
+								"comparison": 0,
+								"value": "1"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 663842932753706,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 806039123157763,
+							"parameters": {
+								"variable": "introTimer",
+								"value": "max(introTimer-dt, 0)"
+							}
+						}
+					],
+					"sid": 356966152916732
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 804678025050091,
+							"parameters": {
+								"variable": "introShowing",
+								"comparison": 0,
+								"value": "1"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 249240414700834,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 391387128253059,
+							"parameters": {
+								"variable": "introTimer",
+								"comparison": 3,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 572919578717276,
+							"parameters": {
+								"variable": "introShowing",
+								"value": "0"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "GuideGame2",
+							"sid": 601833284834112,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 919910392662692,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 698957564675744,
+									"parameters": {
+										"variable": "portalready",
+										"comparison": 0,
+										"value": "0"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 412830227902079,
+									"parameters": {
+										"variable": "gameover",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 267678938191956,
+									"parameters": {
+										"variable": "spawnobstacle",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 384336563278167
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-object-clicked",
+							"objectClass": "Mouse",
+							"sid": 711516877030616,
+							"parameters": {
+								"mouse-button": "left",
+								"click-type": "clicked",
+								"object-clicked": "InfoBtn"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "play-by-name",
+							"objectClass": "Audio",
+							"sid": 293459019904377,
+							"parameters": {
+								"folder": "sounds",
+								"audio-file-name": "\"click\"",
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 421461595301824,
+							"parameters": {
+								"variable": "infoOpen",
+								"value": "1-infoOpen"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 224488090897498,
+							"parameters": {
+								"variable": "introShowing",
+								"value": "0"
+							}
+						}
+					],
+					"sid": 848526469393305,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 235560672696962,
+									"parameters": {
+										"variable": "infoOpen",
+										"comparison": 0,
+										"value": "1"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation",
+									"objectClass": "InfoBtn",
+									"sid": 976550038403437,
+									"parameters": {
+										"animation": "\"active\"",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "set-animation",
+									"objectClass": "GuideGame2",
+									"sid": 881641258195717,
+									"parameters": {
+										"animation": "\"paused\"",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "move-to-top",
+									"objectClass": "GuideGame2",
+									"sid": 977875632719867
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "GuideGame2",
+									"sid": 347941781738703,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "move-to-top",
+									"objectClass": "InfoBtn",
+									"sid": 758449722753267
+								},
+								{
+									"id": "set-time-scale",
+									"objectClass": "System",
+									"sid": 984085724123526,
+									"parameters": {
+										"time-scale": "0"
+									}
+								}
+							],
+							"sid": 809352128882164
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 835586048167035,
+									"parameters": {
+										"variable": "infoOpen",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-time-scale",
+									"objectClass": "System",
+									"sid": 602066959727950,
+									"parameters": {
+										"time-scale": "1"
+									}
+								},
+								{
+									"id": "set-animation",
+									"objectClass": "InfoBtn",
+									"sid": 851202847346363,
+									"parameters": {
+										"animation": "\"normal\"",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "GuideGame2",
+									"sid": 198841192718757,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								}
+							],
+							"sid": 493502027653403,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 183870485014024,
+											"parameters": {
+												"variable": "portalready",
+												"comparison": 0,
+												"value": "0"
+											}
+										},
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 846472390429817,
+											"parameters": {
+												"variable": "gameover",
+												"comparison": 0,
+												"value": "0"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 333097539619702,
+											"parameters": {
+												"variable": "spawnobstacle",
+												"value": "1"
+											}
+										}
+									],
+									"sid": 427644175207887
+								}
+							]
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-object-clicked",
+							"objectClass": "Mouse",
+							"sid": 226080056479921,
+							"parameters": {
+								"mouse-button": "left",
+								"click-type": "clicked",
+								"object-clicked": "GuideGame2"
+							}
+						},
+						{
+							"id": "is-visible",
+							"objectClass": "GuideGame2",
+							"sid": 906075485302100
+						}
+					],
+					"actions": [
+						{
+							"id": "play-by-name",
+							"objectClass": "Audio",
+							"sid": 107089544799116,
+							"parameters": {
+								"folder": "sounds",
+								"audio-file-name": "\"click\"",
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 393606617770849,
+							"parameters": {
+								"variable": "infoOpen",
+								"value": "0"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 273950786520611,
+							"parameters": {
+								"variable": "introShowing",
+								"value": "0"
+							}
+						},
+						{
+							"id": "set-time-scale",
+							"objectClass": "System",
+							"sid": 265367080943003,
+							"parameters": {
+								"time-scale": "1"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "InfoBtn",
+							"sid": 304654834572090,
+							"parameters": {
+								"animation": "\"normal\"",
+								"from": "beginning"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "GuideGame2",
+							"sid": 539230978444627,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 189891279237780,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 697446998480225,
+									"parameters": {
+										"variable": "portalready",
+										"comparison": 0,
+										"value": "0"
+									}
+								},
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 142000644211493,
+									"parameters": {
+										"variable": "gameover",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 646737891178478,
+									"parameters": {
+										"variable": "spawnobstacle",
+										"value": "1"
+									}
+								}
+							],
+							"sid": 144924156448909
+						}
+					]
+				}
+			],
+			"sid": 942540957028168
 		}
 	],
 	"sid": 597134384806259

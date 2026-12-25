@@ -34,9 +34,9 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 1,
+						"x": 0,
 						"y": 0,
-						"width": 1280,
+						"width": 3200,
 						"height": 720,
 						"originX": 0,
 						"originY": 0,
@@ -53,7 +53,7 @@
 				{
 					"type": "lantai",
 					"properties": {
-						"initially-visible": true,
+						"initially-visible": false,
 						"initial-animation": "Animation 1",
 						"initial-frame": 0,
 						"enable-collisions": true,
@@ -87,6 +87,50 @@
 						"height": 89,
 						"originX": 0.5,
 						"originY": -1.2112299465240643,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "FloorScroll",
+					"properties": {
+						"initially-visible": true,
+						"origin": "top-left",
+						"wrap-horizontal": "repeat",
+						"wrap-vertical": "repeat",
+						"image-offset-x": 0,
+						"image-offset-y": 0,
+						"image-scale-x": 1,
+						"image-scale-y": 1,
+						"image-angle": 0,
+						"enable-tile-randomization": false,
+						"x-random": 1,
+						"y-random": 1,
+						"angle-random": 1,
+						"blend-margin-x": 0.1,
+						"blend-margin-y": 0.1
+					},
+					"uid": 142,
+					"sid": 460944673813478,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 0,
+						"y": 630.7245989304813,
+						"width": 3200,
+						"height": 89,
+						"originX": 0,
+						"originY": 0,
 						"color": [
 							1,
 							1,
@@ -631,7 +675,7 @@
 					"type": "Aplayer2",
 					"properties": {
 						"initially-visible": true,
-						"initial-animation": "IDLE",
+						"initial-animation": "kanan",
 						"initial-frame": 0,
 						"enable-collisions": true,
 						"live-preview": false
@@ -666,6 +710,74 @@
 						"height": 139.1142578125,
 						"originX": 0.46511627906976744,
 						"originY": 0.5072463768115942,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "InfoBtn",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "normal",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 138,
+					"sid": 927957439922903,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 1220,
+						"y": 148,
+						"width": 70.4,
+						"height": 61.60000000000001,
+						"originX": 0.5,
+						"originY": 0.5,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						],
+						"z": 0,
+						"angle": 0
+					}
+				},
+				{
+					"type": "GuideGame2",
+					"properties": {
+						"initially-visible": true,
+						"initial-animation": "intro",
+						"initial-frame": 0,
+						"enable-collisions": true,
+						"live-preview": false
+					},
+					"uid": 139,
+					"sid": 958093743170870,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"materialSurfaceType": "smooth",
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 640,
+						"y": 386,
+						"width": 760,
+						"height": 446,
+						"originX": 0.5,
+						"originY": 0.5,
 						"color": [
 							1,
 							1,

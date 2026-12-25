@@ -49,7 +49,7 @@
 					}
 				],
 				"sid": 483069660341818,
-				"name": "IDLE",
+				"name": "IDLE kanan",
 				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,
@@ -131,11 +131,11 @@
 				],
 				"sid": 259711626147634,
 				"name": "kanan",
-				"isLooping": false,
+				"isLooping": true,
 				"isPingPong": false,
 				"repeatCount": 1,
 				"repeatTo": 0,
-				"speed": 5
+				"speed": 9
 			},
 			{
 				"frames": [
@@ -212,6 +212,188 @@
 				],
 				"sid": 667724229051654,
 				"name": "JUMP",
+				"isLooping": false,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 5
+			},
+			{
+				"frames": [
+					{
+						"width": 43,
+						"height": 70,
+						"originX": 0.4418604651162791,
+						"originY": 0.5428571428571428,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7613754,
+						"collisionPoly": {
+							"points": [
+								1,
+								1,
+								0,
+								1,
+								0,
+								0,
+								1,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 43,
+						"height": 71,
+						"originX": 0.5116279069767442,
+						"originY": 0.5633802816901409,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 500539,
+						"collisionPoly": {
+							"points": [
+								1,
+								1,
+								0,
+								1,
+								0,
+								0,
+								1,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 40,
+						"height": 72,
+						"originX": 0.475,
+						"originY": 0.5555555555555556,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 5666970,
+						"collisionPoly": {
+							"points": [
+								1,
+								1,
+								0,
+								1,
+								0,
+								0,
+								1,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 43,
+						"height": 73,
+						"originX": 0.5116279069767442,
+						"originY": 0.5616438356164384,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 4763846,
+						"collisionPoly": {
+							"points": [
+								1,
+								1,
+								0,
+								1,
+								0,
+								0,
+								1,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					},
+					{
+						"width": 43,
+						"height": 71,
+						"originX": 0.4651162790697675,
+						"originY": 0.5492957746478874,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 7967082,
+						"collisionPoly": {
+							"points": [
+								1,
+								1,
+								0,
+								1,
+								0,
+								0,
+								1,
+								0
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 234473965672011,
+				"name": "kiri",
+				"isLooping": true,
+				"isPingPong": false,
+				"repeatCount": 1,
+				"repeatTo": 0,
+				"speed": 9
+			},
+			{
+				"frames": [
+					{
+						"width": 43,
+						"height": 69,
+						"originX": 0.5348837209302326,
+						"originY": 0.5072463768115942,
+						"originalSource": "",
+						"exportFormat": "lossless",
+						"exportQuality": 0.8,
+						"fileType": "image/png",
+						"imageSpriteId": 3134200,
+						"collisionPoly": {
+							"points": [
+								0.7607973421926912,
+								0.020703933747410627,
+								0.9501661129568119,
+								0.9544513457556935,
+								0.15946843853820658,
+								0.9792960662525882,
+								0.15946843853820636,
+								0.5859213250517594,
+								0.03322259136212691,
+								0.35196687370600366,
+								0.06644518272425226,
+								0.05590062111801241
+							]
+						},
+						"useCollisionPoly": true,
+						"duration": 1,
+						"tag": ""
+					}
+				],
+				"sid": 500987774962971,
+				"name": "IDLE kiri",
 				"isLooping": false,
 				"isPingPong": false,
 				"repeatCount": 1,

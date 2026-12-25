@@ -89,7 +89,7 @@
 						"folder": "sounds",
 						"audio-file-name": "\"bgm_menu\"",
 						"loop": "looping",
-						"volume": "0",
+						"volume": "-5",
 						"stereo-pan": "0",
 						"tag-optional": "\"bgm_menu\""
 					}
@@ -129,7 +129,7 @@
 						"folder": "sounds",
 						"audio-file-name": "\"bgm_menu\"",
 						"loop": "looping",
-						"volume": "0",
+						"volume": "-5",
 						"stereo-pan": "0",
 						"tag-optional": "\"bgm_menu\""
 					}

@@ -824,7 +824,7 @@
 								"folder": "sounds",
 								"audio-file-name": "\"bgm_game1end\"",
 								"loop": "looping",
-								"volume": "-1",
+								"volume": "-5",
 								"stereo-pan": "0",
 								"tag-optional": "\"bgm_game1end\""
 							}

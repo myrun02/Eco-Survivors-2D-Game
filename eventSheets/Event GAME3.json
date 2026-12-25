@@ -112,6 +112,46 @@
 			"sid": 804360050042656
 		},
 		{
+			"eventType": "variable",
+			"name": "introShowing",
+			"type": "number",
+			"initialValue": "1",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 960953810463746
+		},
+		{
+			"eventType": "variable",
+			"name": "introTimer",
+			"type": "number",
+			"initialValue": "6",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 363457693979118
+		},
+		{
+			"eventType": "variable",
+			"name": "infoOpen",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 450951262720856
+		},
+		{
+			"eventType": "variable",
+			"name": "fightShown",
+			"type": "number",
+			"initialValue": "0",
+			"comment": "",
+			"isStatic": false,
+			"isConstant": false,
+			"sid": 157772076209696
+		},
+		{
 			"eventType": "block",
 			"conditions": [
 				{
@@ -120,6 +160,16 @@
 					"sid": 511993777782162,
 					"parameters": {
 						"key": 68
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 628128314936257,
+					"parameters": {
+						"variable": "infoOpen",
+						"comparison": 0,
+						"value": "0"
 					}
 				}
 			],
@@ -155,6 +205,16 @@
 					"parameters": {
 						"key": 68
 					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 890532170510724,
+					"parameters": {
+						"variable": "infoOpen",
+						"comparison": 0,
+						"value": "0"
+					}
 				}
 			],
 			"actions": [
@@ -179,6 +239,16 @@
 					"sid": 731129456210850,
 					"parameters": {
 						"key": 65
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 733430538394263,
+					"parameters": {
+						"variable": "infoOpen",
+						"comparison": 0,
+						"value": "0"
 					}
 				}
 			],
@@ -214,6 +284,16 @@
 					"parameters": {
 						"key": 65
 					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 201118578314257,
+					"parameters": {
+						"variable": "infoOpen",
+						"comparison": 0,
+						"value": "0"
+					}
 				}
 			],
 			"actions": [
@@ -239,6 +319,16 @@
 					"parameters": {
 						"key": 87
 					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 911311490542881,
+					"parameters": {
+						"variable": "infoOpen",
+						"comparison": 0,
+						"value": "0"
+					}
 				}
 			],
 			"actions": [
@@ -263,6 +353,16 @@
 					"sid": 340721058250440,
 					"parameters": {
 						"key": 87
+					}
+				},
+				{
+					"id": "compare-eventvar",
+					"objectClass": "System",
+					"sid": 220443063609468,
+					"parameters": {
+						"variable": "infoOpen",
+						"comparison": 0,
+						"value": "0"
 					}
 				}
 			],
@@ -295,6 +395,16 @@
 							"sid": 203789133621612,
 							"parameters": {
 								"key": 49
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 847628473164372,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
 							}
 						}
 					],
@@ -363,6 +473,16 @@
 								"comparison": 0,
 								"value": "1"
 							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 114870897038001,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
 						}
 					],
 					"actions": [
@@ -412,6 +532,16 @@
 							"sid": 979447807331356,
 							"parameters": {
 								"key": 50
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 316303279263693,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
 							}
 						}
 					],
@@ -480,6 +610,16 @@
 								"comparison": 0,
 								"value": "2"
 							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 392624560548206,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
 						}
 					],
 					"actions": [
@@ -529,6 +669,16 @@
 							"sid": 970327107097438,
 							"parameters": {
 								"key": 51
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 934232541439488,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
 							}
 						}
 					],
@@ -597,6 +747,16 @@
 								"comparison": 0,
 								"value": "3"
 							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 837296170112431,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
 						}
 					],
 					"actions": [
@@ -646,6 +806,16 @@
 							"sid": 484175418725085,
 							"parameters": {
 								"key": 52
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 333992937824484,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
 							}
 						}
 					],
@@ -713,6 +883,16 @@
 								"variable": "kuasa",
 								"comparison": 0,
 								"value": "4"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 732979022144263,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
 							}
 						}
 					],
@@ -1565,6 +1745,16 @@
 								"variable": "toxicDead"
 							},
 							"isInverted": true
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 301341596628432,
+							"parameters": {
+								"variable": "introShowing",
+								"comparison": 0,
+								"value": "0"
+							}
 						}
 					],
 					"actions": [
@@ -2293,6 +2483,14 @@
 			],
 			"actions": [
 				{
+					"id": "set-time-scale",
+					"objectClass": "System",
+					"sid": 502069647988099,
+					"parameters": {
+						"time-scale": "1"
+					}
+				},
+				{
 					"id": "set-eventvar-value",
 					"objectClass": "System",
 					"sid": 192268719090946,
@@ -2479,30 +2677,714 @@
 						"folder": "sounds",
 						"audio-file-name": "\"bgm_game3\"",
 						"loop": "looping",
-						"volume": "-1",
+						"volume": "-5",
 						"stereo-pan": "0",
 						"tag-optional": "\"bgm_game3\""
 					}
 				},
 				{
-					"id": "wait",
+					"id": "set-eventvar-value",
 					"objectClass": "System",
-					"sid": 189317576045171,
+					"sid": 390219163150973,
 					"parameters": {
-						"seconds": "2",
-						"use-timescale": true
+						"variable": "introShowing",
+						"value": "1"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 549579922458817,
+					"parameters": {
+						"variable": "introTimer",
+						"value": "6"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 974673756025980,
+					"parameters": {
+						"variable": "infoOpen",
+						"value": "0"
+					}
+				},
+				{
+					"id": "set-eventvar-value",
+					"objectClass": "System",
+					"sid": 175999392071224,
+					"parameters": {
+						"variable": "fightShown",
+						"value": "0"
 					}
 				},
 				{
 					"id": "set-visible",
 					"objectClass": "Sprite9",
-					"sid": 634773475839048,
+					"sid": 244602375608838,
 					"parameters": {
 						"visibility": "invisible"
 					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "watah",
+					"sid": 873134628446248,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "angin",
+					"sid": 671934640644638,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "matahari",
+					"sid": 722653032931021,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "pokoks",
+					"sid": 989766439307760,
+					"parameters": {
+						"visibility": "invisible"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "InfoBtn",
+					"sid": 723487865831433,
+					"parameters": {
+						"animation": "\"normal\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-scale",
+					"objectClass": "InfoBtn",
+					"sid": 334583955228993,
+					"parameters": {
+						"scale": "0.55"
+					}
+				},
+				{
+					"id": "set-animation",
+					"objectClass": "GuideGame3",
+					"sid": 827864231373355,
+					"parameters": {
+						"animation": "\"intro\"",
+						"from": "beginning"
+					}
+				},
+				{
+					"id": "set-visible",
+					"objectClass": "GuideGame3",
+					"sid": 312066228940792,
+					"parameters": {
+						"visibility": "visible"
+					}
+				},
+				{
+					"id": "move-to-top",
+					"objectClass": "GuideGame3",
+					"sid": 471114245518579
+				},
+				{
+					"id": "move-to-top",
+					"objectClass": "InfoBtn",
+					"sid": 650963497967592
 				}
 			],
 			"sid": 147988782679248
+		},
+		{
+			"eventType": "group",
+			"disabled": false,
+			"title": "COMBAT GUIDE & PAUSE",
+			"description": "6-second combat guide on start and top Info button pause/resume toggle",
+			"isActiveOnStart": true,
+			"children": [
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "cursor-is-over-object",
+							"objectClass": "Mouse",
+							"sid": 581800994502718,
+							"parameters": {
+								"object": "InfoBtn"
+							}
+						},
+						{
+							"id": "trigger-once-while-true",
+							"objectClass": "System",
+							"sid": 503359074056210
+						}
+					],
+					"actions": [
+						{
+							"id": "play-by-name",
+							"objectClass": "Audio",
+							"sid": 345875431611880,
+							"parameters": {
+								"folder": "sounds",
+								"audio-file-name": "\"hover\"",
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
+							"id": "set-scale",
+							"objectClass": "InfoBtn",
+							"sid": 282063689028271,
+							"parameters": {
+								"scale": "0.61"
+							}
+						}
+					],
+					"sid": 995706075604348
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "cursor-is-over-object",
+							"objectClass": "Mouse",
+							"sid": 716637447191235,
+							"parameters": {
+								"object": "InfoBtn"
+							},
+							"isInverted": true
+						}
+					],
+					"actions": [
+						{
+							"id": "set-scale",
+							"objectClass": "InfoBtn",
+							"sid": 460879627814427,
+							"parameters": {
+								"scale": "0.55"
+							}
+						}
+					],
+					"sid": 541260065283378
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 129189692754657,
+							"parameters": {
+								"variable": "introShowing",
+								"comparison": 0,
+								"value": "1"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 655591650366889,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 231676090826397,
+							"parameters": {
+								"variable": "introTimer",
+								"value": "max(introTimer-dt, 0)"
+							}
+						}
+					],
+					"sid": 342796484375538
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 245297083792921,
+							"parameters": {
+								"variable": "introShowing",
+								"comparison": 0,
+								"value": "1"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 803645333584648,
+							"parameters": {
+								"variable": "infoOpen",
+								"comparison": 0,
+								"value": "0"
+							}
+						},
+						{
+							"id": "compare-eventvar",
+							"objectClass": "System",
+							"sid": 912521778526594,
+							"parameters": {
+								"variable": "introTimer",
+								"comparison": 3,
+								"value": "0"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 189145572081359,
+							"parameters": {
+								"variable": "introShowing",
+								"value": "0"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "GuideGame3",
+							"sid": 369748726492639,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 772473365923250,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 274287392810755,
+									"parameters": {
+										"variable": "fightShown",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 781103393137257,
+									"parameters": {
+										"variable": "fightShown",
+										"value": "1"
+									}
+								},
+								{
+									"id": "move-to-top",
+									"objectClass": "Sprite9",
+									"sid": 160570850653433
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Sprite9",
+									"sid": 147246519948384,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 397371496744438,
+									"parameters": {
+										"seconds": "1.4",
+										"use-timescale": true
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Sprite9",
+									"sid": 941676786267158,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								}
+							],
+							"sid": 191410164972002
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-object-clicked",
+							"objectClass": "Mouse",
+							"sid": 260218254356769,
+							"parameters": {
+								"mouse-button": "left",
+								"click-type": "clicked",
+								"object-clicked": "InfoBtn"
+							}
+						}
+					],
+					"actions": [
+						{
+							"id": "play-by-name",
+							"objectClass": "Audio",
+							"sid": 799594024729461,
+							"parameters": {
+								"folder": "sounds",
+								"audio-file-name": "\"click\"",
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 847999767353700,
+							"parameters": {
+								"variable": "infoOpen",
+								"value": "1-infoOpen"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 702230665960369,
+							"parameters": {
+								"variable": "introShowing",
+								"value": "0"
+							}
+						}
+					],
+					"sid": 400546394585284,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 595265050794629,
+									"parameters": {
+										"variable": "infoOpen",
+										"comparison": 0,
+										"value": "1"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-animation",
+									"objectClass": "InfoBtn",
+									"sid": 512473394621717,
+									"parameters": {
+										"animation": "\"active\"",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "set-animation",
+									"objectClass": "GuideGame3",
+									"sid": 977760731044018,
+									"parameters": {
+										"animation": "\"paused\"",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "move-to-top",
+									"objectClass": "GuideGame3",
+									"sid": 666897999582393
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "GuideGame3",
+									"sid": 202163629595334,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "move-to-top",
+									"objectClass": "InfoBtn",
+									"sid": 103856861315255
+								},
+								{
+									"id": "set-time-scale",
+									"objectClass": "System",
+									"sid": 871730319781704,
+									"parameters": {
+										"time-scale": "0"
+									}
+								}
+							],
+							"sid": 866975624905736
+						},
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 456422313219222,
+									"parameters": {
+										"variable": "infoOpen",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-time-scale",
+									"objectClass": "System",
+									"sid": 610892437535205,
+									"parameters": {
+										"time-scale": "1"
+									}
+								},
+								{
+									"id": "set-animation",
+									"objectClass": "InfoBtn",
+									"sid": 902078538262545,
+									"parameters": {
+										"animation": "\"normal\"",
+										"from": "beginning"
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "GuideGame3",
+									"sid": 746518925392540,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								}
+							],
+							"sid": 221722918693127,
+							"children": [
+								{
+									"eventType": "block",
+									"conditions": [
+										{
+											"id": "compare-eventvar",
+											"objectClass": "System",
+											"sid": 563373035328935,
+											"parameters": {
+												"variable": "fightShown",
+												"comparison": 0,
+												"value": "0"
+											}
+										}
+									],
+									"actions": [
+										{
+											"id": "set-eventvar-value",
+											"objectClass": "System",
+											"sid": 625047564557782,
+											"parameters": {
+												"variable": "fightShown",
+												"value": "1"
+											}
+										},
+										{
+											"id": "move-to-top",
+											"objectClass": "Sprite9",
+											"sid": 921219422245411
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Sprite9",
+											"sid": 416926460075038,
+											"parameters": {
+												"visibility": "visible"
+											}
+										},
+										{
+											"id": "wait",
+											"objectClass": "System",
+											"sid": 325876722149968,
+											"parameters": {
+												"seconds": "1.4",
+												"use-timescale": true
+											}
+										},
+										{
+											"id": "set-visible",
+											"objectClass": "Sprite9",
+											"sid": 436107465262455,
+											"parameters": {
+												"visibility": "invisible"
+											}
+										}
+									],
+									"sid": 994060820102935
+								}
+							]
+						}
+					]
+				},
+				{
+					"eventType": "block",
+					"conditions": [
+						{
+							"id": "on-object-clicked",
+							"objectClass": "Mouse",
+							"sid": 760507889545684,
+							"parameters": {
+								"mouse-button": "left",
+								"click-type": "clicked",
+								"object-clicked": "GuideGame3"
+							}
+						},
+						{
+							"id": "is-visible",
+							"objectClass": "GuideGame3",
+							"sid": 645863025932086
+						}
+					],
+					"actions": [
+						{
+							"id": "play-by-name",
+							"objectClass": "Audio",
+							"sid": 787502016240125,
+							"parameters": {
+								"folder": "sounds",
+								"audio-file-name": "\"click\"",
+								"loop": "not-looping",
+								"volume": "0",
+								"stereo-pan": "0",
+								"tag-optional": "\"\""
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 676591965053672,
+							"parameters": {
+								"variable": "infoOpen",
+								"value": "0"
+							}
+						},
+						{
+							"id": "set-eventvar-value",
+							"objectClass": "System",
+							"sid": 790872181580763,
+							"parameters": {
+								"variable": "introShowing",
+								"value": "0"
+							}
+						},
+						{
+							"id": "set-time-scale",
+							"objectClass": "System",
+							"sid": 162644442687868,
+							"parameters": {
+								"time-scale": "1"
+							}
+						},
+						{
+							"id": "set-animation",
+							"objectClass": "InfoBtn",
+							"sid": 757525031263961,
+							"parameters": {
+								"animation": "\"normal\"",
+								"from": "beginning"
+							}
+						},
+						{
+							"id": "set-visible",
+							"objectClass": "GuideGame3",
+							"sid": 761427135854795,
+							"parameters": {
+								"visibility": "invisible"
+							}
+						}
+					],
+					"sid": 910469152396124,
+					"children": [
+						{
+							"eventType": "block",
+							"conditions": [
+								{
+									"id": "compare-eventvar",
+									"objectClass": "System",
+									"sid": 482844072447149,
+									"parameters": {
+										"variable": "fightShown",
+										"comparison": 0,
+										"value": "0"
+									}
+								}
+							],
+							"actions": [
+								{
+									"id": "set-eventvar-value",
+									"objectClass": "System",
+									"sid": 685392412132013,
+									"parameters": {
+										"variable": "fightShown",
+										"value": "1"
+									}
+								},
+								{
+									"id": "move-to-top",
+									"objectClass": "Sprite9",
+									"sid": 174604497970949
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Sprite9",
+									"sid": 879026750310647,
+									"parameters": {
+										"visibility": "visible"
+									}
+								},
+								{
+									"id": "wait",
+									"objectClass": "System",
+									"sid": 387275775023070,
+									"parameters": {
+										"seconds": "1.4",
+										"use-timescale": true
+									}
+								},
+								{
+									"id": "set-visible",
+									"objectClass": "Sprite9",
+									"sid": 761709431435115,
+									"parameters": {
+										"visibility": "invisible"
+									}
+								}
+							],
+							"sid": 254996335539300
+						}
+					]
+				}
+			],
+			"sid": 974805595622572
 		}
 	],
 	"sid": 714845338656217
